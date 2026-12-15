@@ -167,3 +167,111 @@ Comparabilité de traitement, texte du Cadre commun (G20 et Club de Paris, nov. 
 - **Coprésidence Chine-France** : deux sources sur trois selon Reuters ; non confirmée officiellement. À écrire au conditionnel ou avec « selon Reuters ».
 - **Remboursement de mars 2026** : Bloomberg titre sur 471 M$ de paiements ; allAfrica donne 333,3 M€ de principal sur l'eurobond 2028. Les deux peuvent être compatibles (coupons d'autres titres) ; texte Bloomberg non lu.
 - Sites écartés comme sources : wansom.ai, iux24.com, wisevoter.com, rallies.ai (agrégateurs probablement automatiques) ; Rio Times (reprises non sourcées).
+
+## 5. Figures proposées
+
+Figures de l'analyse précédente (n° 12) : `table`, `line`, `bars`. Analyse 11 : `pairs`, `stacked`, `map`. Combinaison proposée ici : `stacked`, `slope`, `bars`, `dots` (pas de carte : la géographie n'explique pas le mécanisme ; pas de courbe ni de tableau, déjà dans l'analyse 12).
+
+### Figure 1 (priorité) : `stacked`, série trimestrielle officielle
+
+- **Titre proposé** : « Chine, France, eurobonds et swaps : un cinquième de la dette à négocier »
+- **Argument servi** : l'assiette du traitement est étroite ; l'essentiel de la dette relève de créanciers exclus (dette en FCFA, multilatéraux).
+- **Pourquoi ce type** : barres empilées par trimestre ; montre à la fois la composition et sa dérive pendant la négociation.
+- **Unité** : Md FCFA, encours estimés à taux de change constant, administration centrale.
+- **Source** : Ministère des Finances et du Budget du Sénégal, DGFD, *Bulletin statistique trimestriel de la dette publique – T3 2026*, 6 déc. 2026, tableaux 1 et 5 bis ([PDF](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf)). « Autres » calculé par différence.
+
+| Segment | Fin 2025 | T1 2026 | T2 2026 | T3 2026 |
+|---|---|---|---|---|
+| Dette intérieure en FCFA (exclue) | 7 998,0 | 8 238,7 | 8 539,5 | 8 681,7 |
+| Multilatéraux et institutions régionales (en principe exclus) | 7 307,5 | 7 322,8 | 7 362,9 | 7 464,6 |
+| Bilatéraux (Chine, France et autres) | 2 829,7 | 2 810,7 | 2 780,0 | 2 787,4 |
+| Eurobonds | 2 929,1 | 2 679,2 | 2 679,2 | 2 679,2 |
+| TRS | 998,9 | 998,9 | 998,9 | 998,9 |
+| Autres commerciaux et crédits à l'exportation | 3 349,5 | 3 298,3 | 3 109,3 | 2 945,3 |
+| **Total** | **25 412,7** | **25 348,6** | **25 469,9** | **25 557,2** |
+
+Contrôle : les totaux concordent avec le tableau 1 de la DGFD à 0,1 près. Variante plus lisible : une seule barre (T3 2026) en sept segments, avec Chine (1 135,4) et AFD (864,4) isolées dans les bilatéraux (autres bilatéraux : 787,6).
+
+### Figure 2 : `slope`, avant/après
+
+- **Titre proposé** : « Pendant la négociation, la dette exclue du traitement augmente »
+- **Argument servi** : le Sénégal se finance sur le marché régional (bons du Trésor : 860 → 1 352,2 Md FCFA) pendant qu'il rembourse l'extérieur ; le périmètre protégé grossit, l'assiette négociable se réduit, ce qui renforce la question de la comparabilité.
+- **Valeurs** (Md FCFA, DGFD, même source) : dette intérieure 7 998,0 (fin 2025) → 8 681,7 (T3 2026), +8,5 % ; dette extérieure 17 414,7 → 16 875,5, −3,1 %. En part : intérieure 31,5 % → 34,0 % ; extérieure 68,5 % → 66,0 % (calcul).
+- Option : ajouter une troisième ligne « bons du Trésor » 860,0 → 1 352,2 (+57 %), qui illustre le raccourcissement des maturités.
+
+### Figure 3 : `bars`, comparaison entre pays
+
+- **Titre proposé** : « Dans le Cadre commun, l'accord avec les créanciers officiels a pris de un à quatre ans »
+- **Argument servi** : le calendrier visé par Dakar (accord en 6 à 9 mois selon une source gouvernementale citée par Reuters ; échéance du 13 mars 2027) est plus court que tous les précédents ; le Ghana, avec la même coprésidence Chine-France, a mis environ douze mois.
+- **Valeurs** (mois entre la demande de traitement et l'accord de principe avec le comité officiel ; calculs à partir des dates du Club de Paris, du FMI et de Reuters, section 2) : Ghana ≈ 12 ; Tchad ≈ 21,5 ; Zambie ≈ 28,5 ; Éthiopie ≈ 49. Repère Sénégal : 6 à 9 mois visés (barre hachurée ou annotation, pas une donnée).
+- **Réserve** : pour la Zambie, ≈ 12 mois seulement si l'on part de la présentation formelle au Club de Paris (16 juin 2022) ; à mentionner en note.
+- Variante : barres de délai entre formation du comité et accord de principe (Tchad ≈ 19 ; Zambie ≈ 12 ; Éthiopie ≈ 42 ; Ghana ≈ 8 ; calculs), moins sensibles à la date de demande.
+
+### Figure 4 : `dots`, relation entre décote et comparabilité
+
+- **Titre proposé** : « Les porteurs d'eurobonds ont perdu entre 12 % et 37 % dans les précédents africains ; Moody's attend davantage au Sénégal »
+- **Argument servi** : la comparabilité de traitement fixe un plancher à l'effort des porteurs privés ; l'Éthiopie a vu un accord à −15 % refusé, puis un accord à −12 % accepté parce que la structure (intérêts réglés, échéance courte) compte autant que la décote nominale.
+- **Valeurs** (décote nominale sur les eurobonds, %) : Éthiopie 12 (accord de juin 2026 ; premier accord à 15 rejeté) ; Zambie ≈ 23 (calcul, 840 M$ sur 3,98 Md$) ; Ghana 37 (ministère des Finances du Ghana) ; Sénégal, fourchette Moody's 35 à 65 (pertes attendues, notion différente : valeur actualisée et non décote nominale ; à signaler).
+- **Réserve** : mélange de notions (décote nominale, pertes en valeur actuelle). Si le rédacteur préfère une figure homogène, utiliser à la place des `bars` de la dette de l'administration centrale en % du PIB selon la Cour des comptes : 2019 : 65,59 ; 2020 : 75,50 ; 2021 : 83,58 ; 2022 : 86,62 ; 2023 : 99,67 (avec, en annotation, 74,4 % pour 2023 dans les statistiques antérieures), titre : « La dette révisée a gagné 34 points de PIB en quatre ans ».
+
+## 6. Références académiques
+
+Auteurs vérifiés absents des notes des analyses existantes (main et branches non fusionnées : contrôle par `node` sur `src/bulletins-data.js` et `git show` des branches). Exclus pour cette raison : Rogoff (cité dans `backup/ancienne-version`), Reinhart et Panizza (notes des analyses 4 et 12), Krugman (analyse 11). Notices vérifiées sur RePEc (IDEAS ou EconPapers), les presses universitaires ou CiNii.
+
+1. **Jonathan Eaton et Mark Gersovitz**, « Debt with Potential Repudiation: Theoretical and Empirical Analysis », *Review of Economic Studies*, vol. 48, n° 2, 1981, p. 289-309.
+   - Auteurs : Eaton, professeur émérite (Distinguished Professor) d'économie à Penn State, décédé le 9 février 2024 ([Penn State](https://econ.la.psu.edu/news/department-remembers-jonathan-eaton)) ; Gersovitz, professeur émérite d'économie à l'université Johns Hopkins ([JHU](https://econ.jhu.edu/directory/mark-gersovitz/)).
+   - Idée : aucun tribunal ne peut forcer un État à payer ; il rembourse tant que le coût d'un défaut (perte d'accès au crédit) dépasse celui du remboursement. Les prêteurs le savent et rationnent eux-mêmes le crédit.
+   - Usage : section sur les eurobonds à 48 cents et la perte d'accès au marché depuis 2025 ; explique pourquoi le Sénégal a recouru aux TRS à 7 % plutôt qu'aux eurobonds à 11-12 %.
+   - Notice vérifiée indirectement (liste de références IDEAS : https://ideas.repec.org/p/zbw/kondp2/69.html).
+
+2. **Patrick Bolton et Olivier Jeanne**, « Structuring and Restructuring Sovereign Debt: The Role of Seniority », *Review of Economic Studies*, vol. 76, n° 3, 2009, p. 879-902 ([EconPapers](https://econpapers.repec.org/RePEc:oup:restud:v:76:y:2009:i:3:p:879-902)).
+   - Auteurs : Bolton, professeur de finance et d'économie à l'Imperial College Business School ; Jeanne, professeur d'économie à l'université Johns Hopkins et chercheur non résident au Peterson Institute.
+   - Idée : faute de règle de priorité entre créanciers d'un État, chaque prêteur cherche à rendre sa créance difficile à restructurer, et la dette dans son ensemble devient trop rigide. L'ordre de priorité de fait décide donc de qui supporte la restructuration.
+   - Usage : section sur l'assiette étroite (multilatéraux privilégiés, dette en FCFA exclue, TRS adossés à des titres) ; mécanisme du report de l'effort sur les créanciers restants.
+
+3. **Nicola Gennaioli, Alberto Martin et Stefano Rossi**, « Sovereign Default, Domestic Banks, and Financial Institutions », *Journal of Finance*, vol. 69, n° 2, 2014, p. 819-866 ([EconPapers](https://econpapers.repec.org/RePEc:bla:jfinan:v:69:y:2014:i:2:p:819-866)).
+   - Auteurs : Gennaioli, professeur de finance à l'université Bocconi (Milan) ; Martin, chercheur au CREI et professeur à l'université Pompeu Fabra (Barcelone) ; Rossi, professeur et directeur du département de finance de Bocconi.
+   - Idée : un défaut coûte cher surtout parce qu'il détruit les bilans des banques nationales qui détiennent la dette publique, et donc le crédit à l'économie. Plus les banques détiennent de titres publics, plus un défaut sur ces titres est coûteux pour l'État lui-même.
+   - Usage : justification économique de l'exclusion de la dette en FCFA (banques de l'UMOA, 23 651 Md FCFA de titres publics ; 12 % des actifs des banques sénégalaises selon Fitch) et de l'inquiétude de la BCEAO ; la dimension régionale (huit pays, une banque centrale) est un prolongement à signaler comme interprétation.
+
+4. **Rohan Pitchford et Mark L. J. Wright**, « Holdouts in Sovereign Debt Restructuring: A Theory of Negotiation in a Weak Contractual Environment », *Review of Economic Studies*, vol. 79, n° 2, 2012, p. 812-837 ([EconPapers](https://econpapers.repec.org/RePEc:oup:restud:v:79:y:2012:i:2:p:812-837)). Attention à l'ordre des auteurs (Pitchford en premier).
+   - Auteurs : Pitchford, professeur à la Research School of Economics de l'Université nationale australienne ; Wright, vice-président senior de la division de recherche de la Banque fédérale de réserve de Saint-Louis.
+   - Idée : chaque créancier a intérêt à retarder l'accord pour obtenir davantage, ce qui allonge les restructurations. Les clauses d'action collective limitent ce blocage, sans l'éliminer quand les créanciers sont nombreux et hétérogènes.
+   - Usage : section sur les quatre comités parallèles et la comparabilité de traitement ; explique les durées de la figure 3 et le refus du premier accord éthiopien.
+
+5. **Anna Gelpern, Sebastian Horn, Scott Morris, Brad Parks et Christoph Trebesch**, « How China Lends: A Rare Look into 100 Debt Contracts with Foreign Governments », *Economic Policy*, vol. 38, n° 114, 2023, p. 345-416 ([AidData](https://www.aiddata.org/publications/how-china-lends-journal-article)).
+   - Auteurs : Gelpern, professeure de droit et de finance internationale à Georgetown Law ; Horn, économiste au bureau de l'économiste en chef de la Banque mondiale ; Morris, vice-président de la Banque asiatique de développement ; Parks, directeur exécutif d'AidData (William & Mary) ; Trebesch, professeur à l'université de Kiel et directeur de recherche à l'Institut de Kiel pour l'économie mondiale.
+   - Idée : sur 100 contrats de prêt chinois, beaucoup comportent des clauses de confidentialité, des sûretés et des clauses qui écartent la dette d'une restructuration collective (« no Paris Club »). Cela rend la Chine moins substituable aux créanciers du Club de Paris qu'il n'y paraît.
+   - Usage : section sur la coprésidence Chine-France et sur ce que la Chine gagne à apparaître en créancier coopératif. Signaler un lien personnel possible : Sebastian Horn travaille au bureau de l'économiste en chef de la Banque mondiale (Ismaël a été consultant au bureau Afrique, entité distincte).
+
+6. **Michael Tomz**, *Reputation and International Cooperation: Sovereign Debt across Three Centuries*, Princeton, Princeton University Press, 2007, xxi-299 p. (notice CiNii : https://ci.nii.ac.jp/ncid/BA83621290).
+   - Auteur : professeur de science politique (William Bennett Munro Professor) à l'université Stanford et chercheur au SIEPR.
+   - Idée : sur trois siècles, les États remboursent surtout pour préserver leur réputation auprès des investisseurs, et les créanciers distinguent les défauts excusables (choc extérieur) des défauts de mauvaise foi. La canonnière et les sanctions commerciales ont peu servi.
+   - Usage : section sur la dette cachée : le Sénégal ne restructure pas après un choc mais après une fausse déclaration, ce qui pèse sur la réputation et explique la condition du FMI (dérogation pour fausse déclaration).
+
+Référence de réserve : **Juan J. Cruces et Christoph Trebesch**, « Sovereign Defaults: The Price of Haircuts », *American Economic Journal: Macroeconomics*, vol. 5, n° 3, 2013, p. 85-117 ([IDEAS](https://ideas.repec.org/a/aea/aejmac/v5y2013i3p85-117.html)) : plus la décote est forte, plus les écarts de taux ultérieurs sont élevés et l'exclusion des marchés longue. Utile pour la figure 4 ; ne pas cumuler avec Gelpern et al. (Trebesch deux fois) ; fonction actuelle de Cruces non vérifiée.
+
+## 7. Ouverture, thèse, contre-argument, plan
+
+**Pistes d'ouverture** (au choix) :
+- Le paradoxe des proportions : les deux pays qui coprésident le comité dont dépend le programme du FMI détiennent ensemble 2 000 Md FCFA, soit 7,8 % de la dette de l'administration centrale sénégalaise (DGFD, T3 2026).
+- La date : le 2 décembre 2026, l'eurobond 2048 gagne 1,4 cent, sa plus forte hausse en trois mois, sur la seule rumeur que Pékin et Paris se sont mis d'accord pour présider ensemble (Reuters).
+- L'échéance : le 13 mars 2027, le Sénégal doit 365 M€ sur l'eurobond 2028 ; il n'a encore manqué aucun paiement.
+
+**Thèse (une phrase)** : la coprésidence Chine-France, désormais routinière, peut débloquer le programme du FMI, mais en protégeant la dette en franc CFA et la dette multilatérale le Sénégal concentre l'effort sur un cinquième de sa dette, si bien que le calendrier dépend moins de la géopolitique des créanciers que de la comparabilité entre Pékin, Paris et les porteurs d'eurobonds, et de la capacité de Dakar à faire voter un budget.
+
+**Principal contre-argument** : l'exclusion de la dette en FCFA n'est pas un choix politique mais une contrainte de stabilité financière (Gennaioli, Martin et Rossi ; Fitch ; BCEAO), et le précédent du Ghana (même coprésidence, accord en douze mois, dette intérieure traitée séparément par un échange domestique) montre qu'une assiette étroite n'empêche pas un accord rapide. À discuter : le Ghana a restructuré sa dette intérieure (contexte connu, non vérifié dans ce dossier : à vérifier par le rédacteur s'il l'utilise), ce que le Sénégal refuse ; et le blocage actuel est budgétaire (Assemblée), non créancier.
+
+**Plan proposé (7 sections)** :
+1. Un comité à deux présidents (fait déclencheur ; réaction du marché ; trois conditions du FMI).
+2. D'où vient la crise : une dette révisée, pas un choc (Cour des comptes, FMI, dette cachée ; Tomz).
+3. L'assiette étroite : ce qui est exclu et pourquoi (figure 1 ; dette en FCFA, multilatéraux ; Bolton et Jeanne ; Gennaioli, Martin et Rossi ; BCEAO, Fitch).
+4. Pendant la négociation, le périmètre protégé s'élargit (figure 2 ; bons du Trésor, TRS ; Eaton et Gersovitz).
+5. Pékin et Paris : deux créanciers, deux intérêts (Exim Bank et AFD ; quatrième coprésidence africaine ; Gelpern et al. ; « common action and fair burden »).
+6. La comparabilité, nœud de la négociation (porteurs d'eurobonds, banques, TRS ; Éthiopie, Zambie, Ghana ; figures 3 et 4 ; Pitchford et Wright).
+7. Le verrou intérieur : un budget sans majorité (rejets du 3 et du 18 nov., décret du 19 nov. ; Sonko à l'Assemblée) et scénarios jusqu'au 13 mars 2027.
+
+Éléments complémentaires :
+- Citation chinoise : ministère chinois des Affaires étrangères à Reuters, sur la Zambie (fin 2023) : les créanciers doivent agir selon le principe « common action and fair burden » ([Zawya (Reuters)](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm) ; date exacte non indiquée sur la page, accord zambien avec les porteurs fin octobre 2023). En janvier 2023, Pékin demandait que la Banque mondiale participe à l'allègement de la Zambie ([Bloomberg, 31 janv. 2023](https://www.bloomberg.com/news/articles/2023-01-31/china-wants-the-world-bank-to-offer-debt-relief-to-zambia), titre seulement).
+- Rôle de la France dans la zone franc : depuis la réforme du 21 décembre 2019, les réserves de la BCEAO ne sont plus centralisées au Trésor français et la France s'est retirée des instances de gouvernance ; « La parité fixe avec l'euro est maintenu et le rôle de la France est transformé en celui de garant financier » ([Direction générale du Trésor, 23 déc. 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france)). **Correction de 01-sujets.md** : la France n'a pas cessé d'être garante en 2019 ; elle reste garante financière de la parité. Elle est donc à la fois créancière (AFD) et garante de la monnaie dans laquelle est libellée la dette exclue du traitement.
+- Cadre politique : la dette multilatérale (Banque mondiale, FMI, BAD, BID) n'est pas traitée dans le Cadre commun ; la Chine l'a contesté pour la Zambie. Pour le Sénégal, aucune source lue ne dit si la BOAD et les autres « institutions régionales » (1 430,6 Md FCFA), pour lesquelles Dakar propose un comité séparé, seront traitées.
