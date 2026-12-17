@@ -1,6 +1,307 @@
 // Traductions en chinois simplifié des analyses (catégories en anglais, traduites à l'affichage).
 export const BULLETINS_ZH = [
 {
+  "id": 13,
+  "day": "19",
+  "month": "DEC",
+  "year": "2026",
+  "title": "塞内加尔债务：北京与巴黎同坐一桌，谈的只是五分之一的债务",
+  "excerpt": "塞内加尔的双边债权人于11月底组建了一个拟由中国和法国共同主持的委员会，2027年预算也于12月14日以政令形式生效。国际货币基金组织的贷款计划现在可以提交执董会审议。随后的重组只涉及国家债务的一小部分：负担转向欧洲债券持有人，而决定重组历时长短的，与其说是中法之间的竞争，不如说是可比待遇原则。",
+  "tags": [
+    "主权债务",
+    "塞内加尔",
+    "中国",
+    "法国",
+    "国际货币基金组织",
+    "二十国集团共同框架",
+    "巴黎俱乐部",
+    "欧洲债券",
+    "西非经济货币联盟",
+    "西非国家中央银行"
+  ],
+  "category": "Global Geopolitics",
+  "nutshell": [
+    "2026年11月底，塞内加尔的双边债权人组建了官方债权人委员会，拟由中国和法国共同主持；2027年预算于12月14日以政令形式生效后，国际货币基金组织执董会可以审议一项22亿美元的贷款计划，最早或在12月22日",
+    "达喀尔的方案排除了以非洲法郎计价的债务（占中央政府债务的34%），共同框架排除了多边债务（24%）：中国进出口银行、法国开发署、欧洲债券和互换合约合计仅占存量的22%，因此负担集中于私人债权人",
+    "在共同框架的四个先例中，国际货币基金组织在委员会成立后几天至34个月内批准了贷款计划，但与官方债权人达成协议用了8至42个月；塞内加尔的谈判受到两项约束：2027年3月13日一笔3.65亿欧元的到期款项，以及一个否决其预算的国民议会"
+  ],
+  "content": [
+    {
+      "heading": null,
+      "paragraphs": [
+        "截至2026年9月底，塞内加尔中央政府欠债权人[25,557十亿非洲法郎](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf)，约合450亿美元。其中中国进出口银行持有1,135十亿非洲法郎，法国开发署（AFD）持有864十亿，两者合计占总额的7.8%。然而，拟共同主持[11月底组建的官方债权人委员会](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say)的却是中国和法国，这一构成尚未得到巴黎俱乐部秘书处或塞内加尔财政部的确认。市场认真对待了这一消息：12月2日，2048年到期的美元欧洲债券上涨1.4美分，至48.5美分，为三个月来的最大涨幅。",
+        "十二天后，总统巴西鲁·迪奥马耶·法耶（Bassirou Diomaye Faye）[以政令形式使2027年财政法生效](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/)，国民议会此前已于11月18日以126票对18票否决了该法的第一部分。国际货币基金组织发言人朱莉·科扎克（Julie Kozack）[12月10日重申](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp)，执董会审议[9月1日已达成工作人员级协议](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement)的22亿美元扩展信贷安排之前须满足三项条件，这项政令解决了其中之一。另外两项，即补充融资保证以及对前政府债务虚报问题的豁免，取决于新委员会和基金组织本身。三位接近此事的消息人士称执董会会议定于[12月22日](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html)举行，基金组织未对这一日期置评。",
+        "人们的注意力自然集中在北京与巴黎同坐一桌上，两者在非洲其他地方是竞争对手。决定重组成本和时长的问题则更为平实：重组涉及多大比例的债务，由谁承担负担？达喀尔9月1日提出的[债务处理计划](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds)排除了以非洲法郎计价的债务，而欠多边机构的债务按惯例不纳入二十国集团共同框架。剩余的处理范围包括一家中国国有银行、一家法国机构、持有欧洲债券的基金，以及与国家订立互换合约的银行。本文的论点是：中法共同主持已成为共同框架的惯例，将加快塞内加尔获得基金组织贷款，但处理范围狭窄，使负担集中于私人债权人。决定时间表的，首先是这些债权人之间的可比待遇，其次是塞内加尔行政部门能否让其预算获得接受。"
+      ]
+    },
+    {
+      "heading": "从委员会到基金组织执董会：时间表中较快的部分",
+      "paragraphs": [
+        "在二十国集团和巴黎俱乐部于2020年11月通过的共同框架中，官方债权人委员会先后承担两项职能。首先，它向基金组织提供融资保证，即承诺就符合债务可持续性的减免进行谈判；没有这一承诺，基金组织不能向债务被认定为不可持续的国家贷款。其次，它与债务国谈判一份确定双边债务处理方式的谅解备忘录，然后核实其他债权人是否作出了可比的让步。第一阶段使债权人就一项原则以及取自基金组织可持续性分析的参数作出承诺；委员会一旦成立，几周内即可完成。第二阶段要在合同和授权各异的贷款方之间分摊损失，该机制行动迟缓的名声正是由此而来。",
+        "在这一框架下[申请债务处理的四个国家](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html)都经历了这一顺序。加纳于[2023年5月17日](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana)获批贷款计划，五天前，由中国和法国共同主持的加纳债权人委员会[向基金组织提交了融资保证](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana)；与该委员会的原则性协议直到2024年1月12日才达成。赞比亚的委员会于2022年6月16日成立，[7月30日提供了保证](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework)，执董会[8月31日批准了贷款计划](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia)，原则性协议则等到了2023年6月。乍得方面，执董会于[2021年12月10日](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad)作出决定，距由法国和沙特阿拉伯共同主持的委员会成立已有八个月，协议于2022年11月达成。埃塞俄比亚的谈判因提格雷战争而中断，直到[2024年7月](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr)才获得贷款计划，原则性协议于2025年3月达成，距其委员会成立已有四十二个月。",
+        "塞内加尔进入这一模式时有一个特点：它尚未错过任何一笔到期款项。它于2026年3月13日[偿还了2028年欧洲债券3.333亿欧元](https://fr.allafrica.com/stories/202612020349.html)的本金，并于11月23日支付了2033年欧洲债券的利息。下一笔大额到期款项在2027年3月13日，为同一债券约3.65亿欧元。赞比亚和加纳在开启谈判之前已暂停偿还外债，因此谈判时没有面临任何期限。达喀尔要求“压缩”时间表，并同时与所有类别的债权人进行磋商；与前两者相反，它必须在3月之前决定，是向一个随后将被要求减记的私人债权人付款，还是在谈判中途暂停付款。每付一笔款，都会减少可用储备，并将价值转移给持有最近到期债券的投资者。"
+      ],
+      "figure": {
+        "after": 2,
+        "kind": "pairs",
+        "title": "在共同框架中，基金组织执董会审批来得快，与官方债权人的协议则晚得多（自官方委员会成立以来经过的月数）",
+        "unit": "个月",
+        "labelWidth": 90,
+        "legend": [
+          "基金组织执董会批准贷款计划",
+          "与官方委员会达成原则性协议"
+        ],
+        "items": [
+          {
+            "label": "加纳",
+            "a": 0.2,
+            "b": 8,
+            "aLabel": "0.2",
+            "bLabel": "8"
+          },
+          {
+            "label": "赞比亚",
+            "a": 2.5,
+            "b": 12,
+            "aLabel": "2.5",
+            "bLabel": "12"
+          },
+          {
+            "label": "乍得",
+            "a": 8,
+            "b": 19,
+            "aLabel": "8",
+            "bLabel": "19"
+          },
+          {
+            "label": "埃塞俄比亚",
+            "a": 34,
+            "b": 42,
+            "aLabel": "34",
+            "bLabel": "42"
+          }
+        ],
+        "note": "资料来源：委员会成立日期和原则性协议日期，巴黎俱乐部国别资料（[加纳](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html)、[赞比亚](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html)、[乍得](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html)、[埃塞俄比亚](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html)）；贷款计划批准日期，基金组织新闻稿（[加纳，2023年5月17日](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana)；[赞比亚，2022年8月31日](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia)；[乍得，2021年12月10日](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad)；[埃塞俄比亚，2024年7月29日](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr)）。持续时间由作者按月计算并取整，自委员会成立（乍得2021年4月15日，埃塞俄比亚2021年9月16日，赞比亚2022年6月16日，加纳2023年5月12日）起算至各阶段。塞内加尔的委员会于2026年11月底成立；基金组织执董会尚未作出决定。"
+      }
+    },
+    {
+      "heading": "公共账目修订引发的危机",
+      "paragraphs": [
+        "2025年2月12日，塞内加尔审计法院[发布了审计报告](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/)，审查2019年至2024年3月31日的公共财政状况。报告显示，2023年底中央政府债务达到18,559十亿非洲法郎，占GDP的99.7%，而此前公布的统计数字为74.4%；2023年赤字被重新计算为GDP的12.3%。审计法院查明了2,517十亿非洲法郎在预算框架之外借入的银行债务。基金组织此前已[暂停了2023年与马基·萨勒（Macky Sall）政府达成的18亿美元贷款计划](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout)，随后将其对整个公共部门债务的估计上调至[2024年底约占GDP的132%](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md)，其中包括仍在审计中的四个百分点的国内拖欠。两组数据的统计口径不同；它们所描述的债务自2019年以来每年增加八至十个GDP百分点，而官方统计并未显示这一点。",
+        "斯坦福大学教授、政治学者迈克尔·托姆兹（Michael Tomz）于2007年基于三个世纪的主权债务史表明，投资者根据违约的原因来评判违约：对于明显的外部冲击（如价格下跌或战争）之后的违约，他们原谅得较快；对于暴露出恶意行为的违约，惩罚则更为持久[^1]。赞比亚和加纳是在疫情和2022年美元走强之后进行重组的。塞内加尔重组则是因为其公共账目失实。基金组织执董会须给予的豁免反映了这一点：基金组织在再次贷款之前必须确认虚报已得到纠正，并已采取措施防止其再次发生。对私人债权人而言，实际后果是，协议的价格不仅取决于可持续性分析认定的该国偿付能力，也取决于对新统计数据的信任程度。",
+        "隐性债务的数额随统计口径而变化，这使谈判更加复杂。基金组织在[2025年3月提到约70亿美元](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/)；评级机构如今采用接近130亿美元的数字，其中包括整个公共部门的负债。仅就外债而言，在世界银行国际债务统计中，2023年未申报部分[达到55亿美元](https://findevlab.org/?p=34541)，占GDP的16%，其中约10亿美元欠中国，5亿美元欠法国。因此，委员会的两位预定共同主席也曾在达喀尔申报的范围之外放贷。他们不能像欧洲债券持有人那样以隐瞒行为的受害者自居，后者是依据债务数字有误的募集说明书购买债券的。"
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "line",
+        "title": "修订后的债务在2019年至2023年间增加34个GDP百分点，按基金组织口径自2022年起超过GDP的100%（占GDP百分比）",
+        "unit": "%",
+        "x": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "series": [
+          {
+            "name": "中央政府，审计法院",
+            "values": [
+              65.6,
+              75.5,
+              83.6,
+              86.6,
+              99.7,
+              null,
+              null
+            ],
+            "tone": "a"
+          },
+          {
+            "name": "广义政府，基金组织",
+            "values": [
+              null,
+              null,
+              null,
+              105,
+              118.4,
+              128.4,
+              122.9
+            ],
+            "tone": "c"
+          }
+        ],
+        "yMin": 50,
+        "labelAll": true,
+        "note": "资料来源：塞内加尔审计法院，《2019年至2024年3月31日公共财政状况报告》，2025年2月12日，转引自[Financial Afrik](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique)（中央政府债务，GDP以2014年为基年）；基金组织，《地区经济展望》，序列SENGGXWDGG01GDPPT，由[圣路易斯联邦储备银行（FRED）](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT)发布，2026年1月22日更新（广义政府总债务；2025年为基金组织估计值）。两组数据的口径和GDP基年不同，不应相加或拼接。审计之前，2023年债务公布为GDP的74.4%。数值保留一位小数。"
+      },
+      "factbox": {
+        "title": "要点：从审计到债权人委员会",
+        "items": [
+          "2025年2月12日：审计法院将2023年中央政府债务修订为GDP的99.7%，此前公布为74.4%",
+          "2026年5月：法耶总统以艾哈迈杜·阿尔·阿米努·洛（Ahmadou Al Aminou Lo）取代乌斯曼·松科（Ousmane Sonko）；松科当选国民议会议长",
+          "2026年9月1日：与基金组织工作人员就22亿美元贷款达成协议，并启动债务处理计划",
+          "2026年11月3日和18日：国民议会先后否决2026年修正财政法和2027年预算第一部分",
+          "2026年11月底：官方债权人委员会成立",
+          "2026年12月14日：第2026-2809号政令使2027年财政法生效",
+          "2027年3月13日：2028年欧洲债券约3.65亿欧元到期"
+        ]
+      }
+    },
+    {
+      "heading": "处理范围缩小至债务的一小部分",
+      "paragraphs": [
+        "财政部债务局12月6日发布的[2026年第三季度公共债务统计公报](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf)，可用来衡量达喀尔的计划实际拿出了什么。9月底中央政府所欠的25,557十亿非洲法郎中，以非洲法郎计价的国内债务为8,682十亿，占总额的34.0%。多边机构（世界银行、伊斯兰开发银行、非洲开发银行、基金组织）持有6,034十亿，占23.6%，西非开发银行等区域机构持有1,431十亿。其余为双边债务（2,787十亿）、出口信贷（1,297十亿）和对外商业债务（5,327十亿），后者包括2,679十亿的欧洲债券，以及2025年与外国投资者订立的总收益互换（TRS）项下的999十亿。",
+        "中国进出口银行、法国开发署、欧洲债券和TRS是谈判将围绕的四大板块，合计5,678十亿非洲法郎，占中央政府债务的22.2%。若加上其他双边贷款方、出口信贷和商业银行贷款，处理范围的上限为9,411十亿，占存量的36.8%。自年初以来，这一范围有所收窄：从2025年底到2026年9月底，国内债务增加684十亿（+8.5%），而外债减少539十亿（−3.1%）。国家用在区域市场筹集的资金偿还外部债权人，其国库券（期限不足一年的证券）余额在九个月内从860十亿增至1,352十亿。谈判拖得越久，计划所保护的债务比例就越大。",
+        "哥伦比亚大学和伦敦帝国理工学院教授帕特里克·博尔顿（Patrick Bolton）与约翰斯·霍普金斯大学教授奥利维耶·让纳（Olivier Jeanne）于2009年将这种分配的逻辑形式化：由于不存在针对国家的破产法庭，每个债权人都有动机通过法律形式、地位或附带担保使其债权难以重组，于是仍可重组的债务承担全部调整负担[^2]。多边机构在其他贷款方撤出时仍提供贷款，其优先待遇源于最后贷款人的职能。排除非洲法郎债务则出于区域银行稳定的考虑。每一项例外都有其理由；它们叠加起来则产生一个算术结果。在基金组织可持续性分析所要求的现值减免相同的情况下，处理范围越窄，留在范围内的每个债权人被要求的减记就越大。",
+        "在达喀尔提出的计划中，有两类债权的地位仍不明确。财政部于[2026年3月为TRS辩护](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs)，理由是其年成本约为7%，而欧洲债券为11%至12%；这些TRS是与银行和金融机构（包括非洲金融公司和法国兴业银行）订立的双边合同，详细条款尚未公布。如果这些在隐性债务曝光后订立的互换合约得以豁免，欧洲债券持有人将拒绝接受减记。区域机构以另一种形式提出了同样的问题，达喀尔已为其[提议设立一个单独的委员会](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/)。如果西非开发银行及同类机构获得多边机构待遇，处理范围将再减少1,431十亿非洲法郎，落在私人债权人身上的负担也相应加重。"
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "stacked",
+        "title": "非洲法郎债务与多边和区域机构债务：近三分之二的存量不在处理范围内（占中央政府债务存量的比例，%）",
+        "unit": "%",
+        "labelWidth": 90,
+        "legend": [
+          "以非洲法郎计价的国内债务（排除）",
+          "多边和区域机构",
+          "双边（含中国和法国）",
+          "欧洲债券",
+          "TRS",
+          "其他商业债务和出口信贷"
+        ],
+        "tones": [
+          "f",
+          "d",
+          "a",
+          "c",
+          "e",
+          "b"
+        ],
+        "items": [
+          {
+            "label": "2025年底",
+            "values": [
+              7998,
+              7307.5,
+              2829.7,
+              2929.1,
+              998.9,
+              3349.5
+            ]
+          },
+          {
+            "label": "2026年3月",
+            "values": [
+              8238.7,
+              7322.8,
+              2810.7,
+              2679.2,
+              998.9,
+              3298.3
+            ]
+          },
+          {
+            "label": "2026年6月",
+            "values": [
+              8539.5,
+              7362.9,
+              2780,
+              2679.2,
+              998.9,
+              3109.3
+            ]
+          },
+          {
+            "label": "2026年9月",
+            "values": [
+              8681.7,
+              7464.6,
+              2787.4,
+              2679.2,
+              998.9,
+              2945.3
+            ]
+          }
+        ],
+        "note": "资料来源：塞内加尔财政和预算部融资与债务总局（DGFD），[《公共债务季度统计公报，2026年第三季度》](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf)，2026年12月6日，表1和表5之二；中央政府债务存量按固定汇率估算，不含准公共部门债务和国内拖欠。“其他商业债务和出口信贷”一项由作者以外债减去其他各项计算得出。截至2026年9月30日，在双边债权中，中国进出口银行持有1,135.4十亿非洲法郎，法国开发署持有864.4十亿；多边机构持有6,034.0十亿，区域机构持有1,430.6十亿。比例由作者根据以十亿非洲法郎计的存量计算。",
+        "percent": true
+      }
+    },
+    {
+      "heading": "非洲法郎：债务处理的边界",
+      "paragraphs": [
+        "截至2025年底，西非货币联盟（UMOA）的银行持有[23,651十亿非洲法郎的公共证券](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537)，比一年前增加16.6%。塞内加尔国家证券约占塞内加尔银行资产的12%，金额接近其自有资本，在部分科特迪瓦银行中最高占资产的7%。这些比例由惠誉于[2026年6月测算](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines)，惠誉同时提示，它认为国库券将被排除在任何本币债务重组之外。9月9日货币政策委员会会议结束时，西非国家中央银行（BCEAO）行长让-克洛德·卡西·布鲁（Jean-Claude Kassi Brou）[要求对塞内加尔债务的处理](https://fr.allafrica.com/stories/202609110076.html)能够“维护区域金融市场的稳定”。中央银行不决定重组范围，但它为持有这些证券的银行提供再融资，并接受其中一部分作为贷款抵押品。",
+        "博科尼大学和巴塞罗那国际经济研究中心的经济学家尼古拉·真纳约利（Nicola Gennaioli）、阿尔贝托·马丁（Alberto Martin）和斯特凡诺·罗西（Stefano Rossi）于2014年指出，违约的成本在很大程度上经由国内银行传导：银行持有的公共证券越多，违约对其自有资本的破坏就越大，对企业的信贷收缩也越多，国家就越有动力偿付[^3]。他们的推理针对的是拥有本国货币和本国银行体系的国家。在西非货币联盟，塞内加尔证券由共用一家中央银行的八个国家的银行持有。对非洲法郎债务进行减记，会将部分成本转嫁给科特迪瓦、贝宁或布基纳法索的银行，进而转嫁给它们的借款人，而塞内加尔政府只承担其中一部分。因此，这一排除既关乎达喀尔，也同样关乎整个联盟，它保护的是一项区域公共品：在银行间市场用作抵押品的公共证券的价值。",
+        "2023年2月，即其官方委员会成立前三个月，加纳[置换了830亿塞地的国内债券](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf)，占符合条件存量的85%，随后在八个月内与该委员会达成协议，这是对上述解读最有力的反驳。可见国内重组并未妨碍快速推进，反而扩大而非缩小了处理范围。不过，这一比较有其局限。加纳银行可以向受置换影响的加纳各银行提供流动性，而无需在多个国家之间权衡；西非国家中央银行则无法在支持塞内加尔证券持有人的同时不让整个联盟承担风险。标普9月认为，本币负债[可能被卷入](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29)更广泛的处理。如果基金组织的可持续性分析得出外债减免不足的结论，这一风险便存在。",
+        "2026年前九个月，塞内加尔发行了2,489十亿非洲法郎的公共证券，偿还了3,151十亿，其中1,269十亿为外债：非洲法郎债务已成为其边际融资来源。在2026年修正预算所列的偿债支出中，区域债务[占近58%](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29)。期限缩短（国库券自1月以来增加57%）提高了每个季度的再融资需求，使国家依赖区域银行的购买意愿，而这些银行能够向一个外债正在重组的发行人索要溢价。保护国内债务意味着继续全额偿付，而对外处理范围却要承受减记。欧洲债券持有人明白这一点，并会在评估可比性时提出。"
+      ]
+    },
+    {
+      "heading": "北京与巴黎：利益各异的两个债权人",
+      "paragraphs": [
+        "截至2026年9月底，中国进出口银行持有塞内加尔双边债务的40.7%，法国开发署持有31.0%，二者是该国最大的两个双边贷款方。如果共同主持一事得到确认，中国和法国将继赞比亚、埃塞俄比亚和加纳之后，共同主持第四个非洲共同框架委员会；在乍得，法国与沙特阿拉伯共同担任主席。巴黎俱乐部秘书处设在巴黎的法国财政部国库总司。同一组合的重复出现缩短了就程序达成一致所需的时间，而程序问题曾是赞比亚2021年至2022年延误的原因之一。它并未解决实质问题，即官方和私人债权人之间如何分担负担。",
+        "乔治城大学法学教授安娜·格尔珀恩（Anna Gelpern）与四位合著者（包括基尔世界经济研究所的克里斯托夫·特雷贝施（Christoph Trebesch））于2023年根据一百份中国对外国政府的贷款合同确认，这些合同常含有保密条款、由贷款方控制的担保账户，以及将债务排除在巴黎俱乐部框架下任何集体重组之外的条款[^4]。因此，北京参与与巴黎共同主持的委员会，是对其惯常做法的调整，而非延续。这服务于一项明确的利益：被承认为合作型债权人，同时限制其国有银行的现值损失。在赞比亚案例中，中国外交部[要求](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm)所有债权人遵循“共同行动、公平负担”原则，这一表述既针对债券持有人，也针对多边银行。",
+        "[巴黎俱乐部公布的](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html)赞比亚官方债务处理方案，依靠的是延长期限和降低利率，而非削减本金，这种减免形式照顾了公共债权人的资产负债表，也适合中国的银行。塞内加尔很可能采用同样的模式。这对欧洲债券有直接影响：可比性不仅以名义减记衡量，一个将优惠利率债权延长二十年的官方债权人在现值上作出的让步，私人持有人须对等承担，而后者往往要通过本金减记来实现。因此，在委员会内部，北京和巴黎拥有一项超越其在非洲大陆其他地方竞争关系的共同利益：让私人债权人至少按比例承担减免。",
+        "自[2019年12月21日的改革](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france)以来，西非国家中央银行的外汇储备不再集中存放于法国国库，法国也退出了联盟的治理机构，但它仍是非洲法郎与欧元平价的财政担保方，这一地位在中国一方没有对应。因此，法国通过法国开发署成为委员会将处理之债务的债权人，同时又是计划所排除债务的计价货币的担保方。若将处理扩大到非洲法郎债务而引发区域银行危机，这一担保将受到考验，这使巴黎有理由维护达喀尔划定的范围。此外，法国政府的谈判对象国，其议会多数党的部分政治话语建立在批评法国存在之上，法方的每一项让步在达喀尔都会从这一角度被解读。"
+      ]
+    },
+    {
+      "heading": "可比待遇：决定时长的变量",
+      "paragraphs": [
+        "共同框架文本对规则的表述毫不含糊：与官方债权人签署谅解备忘录的国家“须向其所有其他官方双边债权人和私人债权人寻求至少同样优惠的待遇”。[同一文件](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf)明确，评估依据的是名义偿债额、存量净现值和所处理债权期限的变化。这三项标准留下了相当大的解释空间，因为根据所采用的贴现率，期限延长在现值上可能相当于名义减记。基金组织针对低收入国家的可持续性分析采用5%的贴现率，而投资基金则按困境证券的市场收益率计算；同一协议在前者看来可能很慷慨，在后者看来却不够，谈判的大部分时间正耗费在这一差距上。",
+        "澳大利亚国立大学的罗汉·皮奇福德（Rohan Pitchford）与时任加州大学洛杉矶分校的马克·赖特（Mark Wright）在2012年发表的模型中提出，主权债务重组之所以旷日持久，是因为每个债权人都能通过推迟同意来获得优于他人的条件，代价是可能有一部分债权人被排除在最终协议之外[^5]。达喀尔10月提出的方案为双边债权人、债券持有人、商业银行和区域机构设立[四个平行委员会](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/)，增加了这类观望立场，基金组织则重申只存在一个共同框架。政府希望通过同时推进讨论来节省时间；但它也制造了四个对话方，每一方都有动力在其他各方之后、在得知他人让步程度之后再达成协议。",
+        "2026年1月29日，埃塞俄比亚官方委员会认定与其欧洲债券持有人达成的首份协议[不符合可比性要求](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/)，尽管该协议包含15%的减记。第二份协议于[6月29日达成](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/)，减记仅为12%，但期限更短并结清了未付利息，7月31日被[认定在现阶段符合要求](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/)。可见名义减记并非决定性标准。加纳的债券持有人对130亿美元的债券接受了[37%的名义减记](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf)；赞比亚的持有人将[39.8亿美元的债权置换为30.5亿美元](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework)的新债券，按这些金额计算，削减幅度约为23%。塞内加尔欧洲债券自9月以来报价约50美分，投资者预期其让步将大于埃塞俄比亚。",
+        "与官方委员会相对的，是一个[由至少八家基金管理公司组成的团体](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html)，先后由伟凯律师事务所（White & Case）和Alvarez & Marsal担任顾问，估计持有约42%的流通欧洲债券。商业银行，包括渣打银行、法国兴业银行、东方汇理银行（Crédit Agricole CIB）和三菱日联金融集团（MUFG），组建了自己的委员会。在[Debt Justice和FRAPP基于世界银行统计数据所作的预测](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf)中，2026年塞内加尔外债偿付额的62%应流向私人债权人，这解释了北京和巴黎为何坚持要求私人债权人作出贡献。债券持有人拥有一个此前非洲先例未曾给予他们的论据：他们是依据错误数字购买债券的，而部分隐性债务是欠双边债权人的。他们将主张，接受了未申报融资的官方贷款方不能要求他们作出比官方贷款方更大的让步。"
+      ]
+    },
+    {
+      "heading": "达喀尔的掣肘：没有多数支持的预算",
+      "paragraphs": [
+        "2026年5月，法耶总统[解除了总理乌斯曼·松科的职务](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/)，任命职业中央银行家艾哈迈杜·阿尔·阿米努·洛接任。松科创立的爱国党（Pastef）在国民议会165个席位中占有130席，松科此后担任议长。国民议会于11月3日以先决问题动议否决了2026年修正财政法，又于11月18日否决了[2027年预算第一部分](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html)。总统于[11月19日以政令](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/)使修正财政法生效，赤字为GDP的7.6%，投资减少555十亿非洲法郎；随后又以[12月14日第2026-2809号政令](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html)使2027年预算生效，依据是宪法第68条，该条允许在议会未于六十天期限内表决法案时采用这一程序。",
+        "这项政令满足了基金组织提出的形式条件，但没有解决三年期贷款计划每次半年审查时都会出现的问题。议员们通过了一项[对修正财政法政令提出异议的决议](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/)，乌斯曼·松科则[称基金组织要求的重组有辱国格](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout)，认为其违背国家主权。通过政令实施的预算调整约束的是行政部门，而非国民代表机构。以财政整顿承诺换取减记的债权人知道，敌对的议会多数可以否决税收法律，阻止贷款协议的批准，并使每项节支措施都成为总统府与国民议会之间的冲突议题。此外，爱国党拥有足够票数通过对洛政府的不信任动议，一旦通过，谈判将在官方委员会和债券持有人期待一个稳定对话方之际中断。这一政治风险未体现在可持续性分析中，却将计入他们所要求的价格。",
+        "从现在到3月13日，达喀尔面临两项选择。第一项涉及2028年欧洲债券的到期款项：支付可以维护一个从未违约的债务国的声誉，但会将约240十亿非洲法郎转移给它随后将要求减记的债权人，而此时每一法郎储备都需精打细算。第二项涉及处理范围的透明度。公布TRS的条款以及对区域机构的拟议处理方式，将使欧洲债券持有人失去其最有力的拖延理由，也使官方委员会能够在各方均知晓的基础上评估可比性。共同框架的先例表明，迟缓与其说来自程序，不如说来自债权人之间的信息不对称。塞内加尔政府的危机源于信息隐瞒，它有条件比前人更快地消除这些不对称。"
+      ]
+    },
+    {
+      "heading": "情景分析",
+      "paragraphs": [],
+      "scenarios": [
+        {
+          "level": "most",
+          "title": "贷款计划获批，私人谈判拖过3月到期日",
+          "text": "基金组织执董会于12月底或1月批准贷款计划，首笔款项随即拨付。塞内加尔动用这笔拨款和区域市场资金，支付2027年3月13日的到期款项。与官方委员会的谅解备忘录以期限延长为基础，于2027年下半年签署；与欧洲债券持有人的协议在数月后达成，此前至少出现一次不利的可比性评估。非洲法郎债务仍不在处理范围内，代价是在西非货币联盟市场上发行期限短、成本高的证券。"
+        },
+        {
+          "level": "less",
+          "title": "一揽子方案缩短谈判",
+          "text": "达喀尔在春季之前公布TRS条款并确定区域机构的处理方式，然后依据基金组织的参数，同时向官方委员会和私人债权人提出方案。中法两位共同主席迅速确认一项兼具适度减记和期限延长的欧洲债券置换符合可比性。与委员会的原则性协议在2027年夏季之前达成，欧洲债券价格明显回升至50美分以上。"
+        },
+        {
+          "level": "least",
+          "title": "国民议会施压下暂停付款",
+          "text": "总统府与爱国党的冲突蔓延至税收法律，或演变为对洛政府的不信任动议。贷款计划的首次审查推迟，预期拨款未能到位，塞内加尔暂停支付2027年3月的款项。正式违约使市场要求的减记幅度扩大，西非货币联盟的银行减少认购塞内加尔证券，西非国家中央银行不得不支持其流动性，由此引出是否处理非洲法郎债务的问题。"
+        }
+      ]
+    },
+    {
+      "heading": "Sources",
+      "paragraphs": [
+        "[Ministry of Finance and Budget of Senegal (DGFD), Quarterly statistical bulletin of public debt, Q3 2026, 6 December 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf) | [Ministry of Finance and Budget of Senegal, launch of the Senegal Debt Treatment Plan (PTDS), 1 September 2026](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds) | [Ministry of Finance and Budget of Senegal, clarification on TRS-type operations, 24 March 2026](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs) | [IMF, Press Release No. 26/282, staff-level agreement on an Extended Credit Facility with Senegal, 1 September 2026](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement) | [IMF, Press Release No. 25/360, conclusion of the staff visit to Senegal, 6 November 2025](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md) | [CNBC Africa (Reuters), Senegal's bilateral lenders form official creditor committee, 3 December 2026](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say) | [Le Soleil, President Diomaye Faye brings the 2027 finance law into force by decree, 14 December 2026](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/) | [Dakaractu, 2027 initial finance law brought into force by decree, 15 December 2026](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html) | [Dakaractu, IMF Executive Board expected to consider the programme on 22 December, 14 December 2026](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html) | [ModernGhana (Reuters), IMF chalks out roadmap for approval of Senegal's programme, 11 December 2026](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp) | [Al Jazeera, Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout, 15 December 2026](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) | [Dakaractu, 2027 finance bill rejected by 126 votes to 18, 18 November 2026](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html) | [Benin Web TV, Diomaye Faye brings the 2026 supplementary budget into force by decree, 19 November 2026](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/) | [Africanews, Faye replaces Sonko with economist PM, 26 May 2026](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/) | [Le Journal de l'Économie sénégalaise via AllAfrica, Senegal's eurobond repayment schedule, 30 November 2026](https://fr.allafrica.com/stories/202612020349.html) | [Le Soleil, audit of public finances: the Court of Auditors' report, 13 February 2025](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/) | [Financial Afrik, the Court of Auditors publishes figures on public debt, 12 February 2025](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique) | [Financial Afrik, hidden debt, undeclared debt, odious debt, 19 June 2026](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/) | [FinDevLab, Senegal's undeclared external public debt, 8 December 2025](https://findevlab.org/?p=34541) | [IMF, general government gross debt of Senegal (% of GDP), via FRED](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT) | [TimesLIVE (Reuters), Senegal aims for rapid debt fix under enhanced version of G20 mechanism, 13 October 2026](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/) | [Polity (Reuters), Senegal's $44bn debt dilemma, 29 September 2026](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) | [Dakaractu (Reuters), bondholders organise, 10 September 2026](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html) | [Sika Finance, government securities held by WAMU banks in 2025 (BCEAO annual report)](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537) | [EcoMatin, Fitch and West African banks exposed to Senegalese debt, 26 June 2026](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines) | [Le Journal de l'Économie sénégalaise via AllAfrica, BCEAO monetary policy committee, 10 September 2026](https://fr.allafrica.com/stories/202609110076.html) | [French Treasury (Direction générale du Trésor), reform of monetary cooperation between the WAEMU and France, 23 December 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france) | [Debt Justice and FRAPP, Senegal: private creditor profit, April 2026](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf) | [G20 and Paris Club, Common Framework for Debt Treatments beyond the DSSI, November 2020](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf) | [Paris Club, the Common Framework and lessons learned](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html) | [Paris Club, Ghana country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html) | [Paris Club, Zambia country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html) | [Paris Club, Chad country page](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html) | [Paris Club, Ethiopia country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html) | [IMF, Press Release No. 23/147 on Ghana's creditor committee, 12 May 2023](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana) | [IMF, Press Release No. 23/151, Ghana programme, 17 May 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana) | [IMF, Press Release No. 22/282 on Zambia's creditor committee, 30 July 2022](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework) | [IMF, Press Release No. 22/297, Zambia programme, 31 August 2022](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia) | [IMF, Press Release No. 21/375, Chad programme, 10 December 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad) | [IMF, Press Release No. 24/291, Ethiopia programme, 29 July 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr) | [Ghana Ministry of Finance, results of the domestic debt exchange, 14 February 2023](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf) | [Ghana Ministry of Finance, completion of the eurobond consent solicitations, 3 October 2024](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf) | [CNBC Africa (Reuters), Zambia strikes preliminary deal on $3 bln international bond rework, 25 March 2024](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework) | [Ethiopian Ministry of Finance, official committee's assessment of non-compliance, 29 January 2026](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/) | [Ethiopian Ministry of Finance, agreement in principle with bondholders, 29 June 2026](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/) | [Ethiopian Ministry of Finance, favourable comparability of treatment assessment, August 2026](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/) | [Zawya (Reuters), China calls on Zambia's creditors to take fair burden in debt restructuring](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm)"
+      ]
+    }
+  ],
+  "notes": [
+    "迈克尔·托姆兹，斯坦福大学政治学教授（William Bennett Munro Professor），斯坦福经济政策研究所研究员。Reputation and International Cooperation: Sovereign Debt across Three Centuries, Princeton, Princeton University Press, 2007.",
+    "帕特里克·博尔顿，法国经济学家，哥伦比亚大学和伦敦帝国理工学院商学院教授；奥利维耶·让纳，法国经济学家，约翰斯·霍普金斯大学教授，彼得森国际经济研究所兼任研究员。“Structuring and Restructuring Sovereign Debt: The Role of Seniority”，Review of Economic Studies，第76卷第3期，2009年，第879-902页。",
+    "尼古拉·真纳约利，博科尼大学（米兰）金融学教授；阿尔贝托·马丁，国际经济研究中心（CREi）研究员、庞培法布拉大学（巴塞罗那）教授；斯特凡诺·罗西，博科尼大学金融学教授。“Sovereign Default, Domestic Banks, and Financial Institutions”，Journal of Finance，第69卷第2期，2014年，第819-866页。",
+    "安娜·格尔珀恩，乔治城大学法律中心法学与国际金融教授；塞巴斯蒂安·霍恩（Sebastian Horn），世界银行经济学家；斯科特·莫里斯（Scott Morris），时任全球发展中心研究员；布拉德·帕克斯（Brad Parks），AidData（威廉与玛丽学院）执行主任；克里斯托夫·特雷贝施，基尔大学教授、基尔世界经济研究所研究主任。“How China Lends: A Rare Look into 100 Debt Contracts with Foreign Governments”，Economic Policy，第38卷第114期，2023年，第345-416页。",
+    "罗汉·皮奇福德，澳大利亚国立大学经济学研究院教授；马克·L. J. 赖特（Mark L. J. Wright），时任加州大学洛杉矶分校经济学教授，后任职于美国联邦储备体系。“Holdouts in Sovereign Debt Restructuring: A Theory of Negotiation in a Weak Contractual Environment”，Review of Economic Studies，第79卷第2期，2012年，第812-837页。"
+  ]
+},
+{
   "id": 12,
   "day": "19",
   "month": "NOV",

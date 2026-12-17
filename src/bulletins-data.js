@@ -1,6 +1,307 @@
 // Données des analyses (FR, EN). Champs facultatifs : nutshell, figure(s), factbox, scenarios, notes.
 const BULLETINS_FR = [
 {
+  "id": 13,
+  "day": "19",
+  "month": "DÉC",
+  "year": "2026",
+  "title": "Dette du Sénégal : Pékin et Paris à la même table, pour un cinquième de la dette",
+  "excerpt": "Les créanciers bilatéraux du Sénégal ont formé à la fin de novembre un comité que coprésideraient la Chine et la France, et le budget 2027 est entré en vigueur par décret le 14 décembre. Le programme du FMI peut désormais passer devant son conseil. La restructuration qui suivra ne portera que sur une fraction de la dette de l'État : l'effort se reporte sur les porteurs d'eurobonds, et la comparabilité de traitement, davantage que la rivalité sino-française, fixera sa durée.",
+  "tags": [
+    "Dette souveraine",
+    "Sénégal",
+    "Chine",
+    "France",
+    "FMI",
+    "Cadre commun du G20",
+    "Club de Paris",
+    "Eurobonds",
+    "UEMOA",
+    "BCEAO"
+  ],
+  "category": "Géopolitique mondiale",
+  "nutshell": [
+    "À la fin de novembre 2026, les créanciers bilatéraux du Sénégal ont formé un comité officiel que la Chine et la France coprésideraient ; avec le budget 2027 mis en vigueur par décret le 14 décembre, le conseil du FMI peut examiner un programme de 2,2 milliards de dollars, peut-être dès le 22 décembre",
+    "Le plan de Dakar écarte la dette en franc CFA (34 % de la dette de l'administration centrale), et le Cadre commun écarte la dette multilatérale (24 %) : Exim Bank of China, l'AFD, les eurobonds et les swaps ne totalisent que 22 % de l'encours, si bien que l'effort se concentre sur les créanciers privés",
+    "Dans les quatre précédents du Cadre commun, le FMI a approuvé son programme entre quelques jours et 34 mois après la formation du comité, mais l'accord avec les créanciers officiels a pris de 8 à 42 mois ; le Sénégal négocie sous la contrainte d'une échéance de 365 millions d'euros le 13 mars 2027 et d'une Assemblée qui rejette ses budgets"
+  ],
+  "content": [
+    {
+      "heading": null,
+      "paragraphs": [
+        "À la fin de septembre 2026, l'administration centrale sénégalaise devait [25 557 milliards de francs CFA](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf) à ses créanciers, soit environ 45 milliards de dollars. Exim Bank of China en détenait 1 135 milliards et l'Agence française de développement (AFD) 864 milliards, 7,8 % du total à elles deux. Ce sont pourtant la Chine et la France qui coprésideraient le [comité des créanciers officiels formé à la fin de novembre](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say), une composition que ni le secrétariat du Club de Paris ni le ministère sénégalais des Finances n'ont confirmée. Le marché a pris l'information au sérieux : le 2 décembre, l'eurobond en dollars à échéance 2048 a gagné 1,4 cent, à 48,5 cents, sa plus forte hausse en trois mois.",
+        "Douze jours plus tard, le président Bassirou Diomaye Faye a [mis en vigueur par décret la loi de finances 2027](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/), dont l'Assemblée nationale avait rejeté la première partie le 18 novembre par 126 voix contre 18. Le décret lève l'une des trois conditions que la porte-parole du FMI, Julie Kozack, avait [rappelées le 10 décembre](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp) avant toute réunion du conseil d'administration sur la facilité élargie de crédit de 2,2 milliards de dollars [conclue au niveau des services le 1er septembre](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement). Les deux autres, des assurances de financement supplémentaires et une dérogation pour les fausses déclarations de dette du gouvernement précédent, dépendent du nouveau comité et du Fonds lui-même. Trois sources proches du dossier situent la réunion du conseil [le 22 décembre](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html), date que le FMI n'a pas commentée.",
+        "L'attention se porte naturellement sur la présence de Pékin et de Paris à la même table, deux puissances concurrentes ailleurs en Afrique. La question qui décidera du coût et de la durée de la restructuration est plus prosaïque : sur quelle part de la dette porte-t-elle, et qui en supporte la charge ? Le [plan de traitement de la dette](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds) présenté par Dakar le 1er septembre exclut la dette libellée en franc CFA, et la dette due aux institutions multilatérales échappe par convention au Cadre commun du G20. L'assiette restante réunit une banque publique chinoise, une agence française, des fonds porteurs d'eurobonds et des banques ayant conclu des swaps avec l'État. L'argument développé ici est que la coprésidence sino-française, devenue une routine du Cadre commun, accélérera l'accès au FMI, mais que l'étroitesse de l'assiette concentre l'effort sur les créanciers privés. La comparabilité de traitement entre ces créanciers, puis la capacité de l'exécutif sénégalais à faire accepter ses budgets, fixeront le calendrier."
+      ]
+    },
+    {
+      "heading": "Du comité au conseil du FMI, la partie rapide du calendrier",
+      "paragraphs": [
+        "Dans le Cadre commun, adopté par le G20 et le Club de Paris en novembre 2020, le comité des créanciers officiels remplit deux fonctions successives. Il fournit d'abord au FMI des assurances de financement : l'engagement de négocier un allègement compatible avec la viabilité de la dette, sans lequel le Fonds ne peut pas prêter à un pays dont la dette est jugée insoutenable. Il négocie ensuite avec le débiteur un protocole d'accord qui fixe le traitement de la dette bilatérale, puis vérifie que les autres créanciers consentent un effort comparable. La première étape engage les créanciers sur un principe et sur des paramètres tirés de l'analyse de viabilité du FMI ; elle se règle en quelques semaines lorsque le comité est constitué. La seconde répartit des pertes entre des prêteurs aux contrats et aux mandats différents, et c'est elle qui a fait la réputation de lenteur du dispositif.",
+        "Les [quatre pays qui ont demandé un traitement](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html) dans ce cadre ont tous suivi cette séquence. Le Ghana a obtenu l'approbation de son programme le [17 mai 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana), cinq jours après que son comité, coprésidé par la Chine et la France, eut [transmis ses assurances au FMI](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana) ; l'accord de principe avec ce même comité n'est venu que le 12 janvier 2024. Pour la Zambie, le comité formé le 16 juin 2022 a [fourni ses assurances le 30 juillet](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework), le conseil a [approuvé le programme le 31 août](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia) et l'accord de principe a attendu juin 2023. Au Tchad, le conseil s'est prononcé le [10 décembre 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad), huit mois après la formation d'un comité coprésidé par la France et l'Arabie saoudite, et l'accord a suivi en novembre 2022. L'Éthiopie, où la guerre du Tigré a suspendu les discussions, n'a obtenu son programme qu'en [juillet 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr) et l'accord de principe en mars 2025, quarante-deux mois après la création de son comité.",
+        "Le Sénégal entre dans ce schéma avec une particularité : il n'a encore manqué aucune échéance. Il a [remboursé 333,3 millions d'euros](https://fr.allafrica.com/stories/202612020349.html) de principal sur l'eurobond 2028 le 13 mars 2026 et payé le 23 novembre le coupon de l'eurobond 2033. La prochaine échéance lourde tombe le 13 mars 2027, environ 365 millions d'euros sur le même titre. La Zambie et le Ghana avaient suspendu le service de leur dette extérieure avant d'ouvrir les négociations et ne négociaient donc contre aucune date. Dakar, qui demande un calendrier « compressé » et des consultations menées en parallèle avec toutes les catégories de créanciers, doit au contraire décider d'ici mars s'il paie un créancier privé auquel il demandera ensuite une décote, ou s'il suspend ses paiements au milieu de la négociation. Chaque paiement effectué réduit les réserves disponibles et transfère de la valeur aux porteurs qui détiennent les titres les plus proches de l'échéance."
+      ],
+      "figure": {
+        "after": 2,
+        "kind": "pairs",
+        "title": "Dans le Cadre commun, le conseil du FMI arrive vite, l'accord avec les créanciers officiels beaucoup plus tard (mois écoulés depuis la formation du comité officiel)",
+        "unit": "mois",
+        "labelWidth": 90,
+        "legend": [
+          "Approbation du programme par le conseil du FMI",
+          "Accord de principe avec le comité officiel"
+        ],
+        "items": [
+          {
+            "label": "Ghana",
+            "a": 0.2,
+            "b": 8,
+            "aLabel": "0,2",
+            "bLabel": "8"
+          },
+          {
+            "label": "Zambie",
+            "a": 2.5,
+            "b": 12,
+            "aLabel": "2,5",
+            "bLabel": "12"
+          },
+          {
+            "label": "Tchad",
+            "a": 8,
+            "b": 19,
+            "aLabel": "8",
+            "bLabel": "19"
+          },
+          {
+            "label": "Éthiopie",
+            "a": 34,
+            "b": 42,
+            "aLabel": "34",
+            "bLabel": "42"
+          }
+        ],
+        "note": "Sources : dates de formation des comités et des accords de principe, fiches pays du Club de Paris ([Ghana](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html), [Zambie](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html), [Tchad](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html), [Éthiopie](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html)) ; dates d'approbation des programmes, communiqués du FMI ([Ghana, 17 mai 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana) ; [Zambie, 31 août 2022](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia) ; [Tchad, 10 décembre 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad) ; [Éthiopie, 29 juillet 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr)). Durées calculées par l'auteur en mois, arrondies, entre la formation du comité (Tchad 15 avril 2021, Éthiopie 16 septembre 2021, Zambie 16 juin 2022, Ghana 12 mai 2023) et chaque étape. Pour le Sénégal, le comité a été formé à la fin de novembre 2026 ; le conseil du FMI n'a pas encore statué."
+      }
+    },
+    {
+      "heading": "Une crise ouverte par la révision des comptes publics",
+      "paragraphs": [
+        "Le 12 février 2025, la Cour des comptes du Sénégal a [publié son audit](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/) de la situation des finances publiques de 2019 au 31 mars 2024. La dette de l'administration centrale y atteint 18 559 milliards de FCFA à la fin de 2023, soit 99,7 % du PIB, contre 74,4 % dans les statistiques publiées jusque-là, et le déficit de 2023 est recalculé à 12,3 % du PIB. La Cour recense 2 517 milliards de FCFA de dette bancaire contractée hors du cadre budgétaire. Le FMI, qui avait [suspendu le programme de 1,8 milliard de dollars](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) conclu en 2023 avec le gouvernement de Macky Sall, a ensuite porté son propre chiffre à [environ 132 % du PIB à la fin de 2024](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md) pour l'ensemble du secteur public, dont quatre points d'arriérés intérieurs encore en cours d'audit. Les deux séries ne couvrent pas le même périmètre ; elles décrivent une dette qui a progressé de huit à dix points de PIB par an depuis 2019 sans que les statistiques officielles le montrent.",
+        "Sur trois siècles de dette souveraine, le politiste Michael Tomz, professeur à l'université Stanford, a montré en 2007 que les investisseurs jugent un défaut à ses causes : ils pardonnent assez vite celui qui suit un choc extérieur visible, une chute des cours ou une guerre, et pénalisent plus durablement celui qui révèle un comportement de mauvaise foi[^1]. La Zambie et le Ghana ont restructuré après la pandémie et le renchérissement du dollar de 2022. Le Sénégal restructure parce que ses comptes publics étaient faux. La dérogation que doit accorder le conseil du FMI en porte la trace : le Fonds doit constater que les fausses déclarations ont été corrigées et que des mesures empêchent leur répétition avant de prêter de nouveau. Pour les créanciers privés, la conséquence pratique est que le prix d'un accord dépendra aussi de la confiance accordée aux nouvelles statistiques, et pas seulement de la capacité de paiement que l'analyse de viabilité attribuera au pays.",
+        "Le montant de la dette dissimulée varie avec le périmètre retenu, ce qui complique la négociation. Le FMI parlait d'environ [7 milliards de dollars en mars 2025](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/) ; les agences de notation retiennent aujourd'hui un chiffre proche de 13 milliards, qui inclut des engagements de l'ensemble du secteur public. Sur la seule dette extérieure, la part non déclarée en 2023 [atteignait 5,5 milliards de dollars](https://findevlab.org/?p=34541), 16 % du PIB, dans les statistiques de la dette internationale de la Banque mondiale, dont environ 1 milliard dû à la Chine et 500 millions à la France. Les deux coprésidents pressentis du comité ont donc prêté, eux aussi, au-delà de ce que Dakar déclarait. Ils ne peuvent pas se poser en victimes de la dissimulation comme le font les porteurs d'eurobonds, qui ont acheté des titres sur la foi de prospectus dont les chiffres de dette étaient inexacts."
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "line",
+        "title": "La dette révisée gagne 34 points de PIB de 2019 à 2023 et dépasse 100 % du PIB sur le périmètre du FMI dès 2022 (% du PIB)",
+        "unit": "%",
+        "x": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "series": [
+          {
+            "name": "Administration centrale, Cour des comptes",
+            "values": [
+              65.6,
+              75.5,
+              83.6,
+              86.6,
+              99.7,
+              null,
+              null
+            ],
+            "tone": "a"
+          },
+          {
+            "name": "Administrations publiques, FMI",
+            "values": [
+              null,
+              null,
+              null,
+              105,
+              118.4,
+              128.4,
+              122.9
+            ],
+            "tone": "c"
+          }
+        ],
+        "yMin": 50,
+        "labelAll": true,
+        "note": "Sources : Cour des comptes du Sénégal, Rapport sur la situation des finances publiques, exercices 2019 au 31 mars 2024, 12 février 2025, d'après [Financial Afrik](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique) (dette de l'administration centrale, PIB en base 2014) ; FMI, Perspectives économiques régionales, série SENGGXWDGG01GDPPT diffusée par la [Federal Reserve Bank of St. Louis (FRED)](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT), mise à jour du 22 janvier 2026 (dette brute des administrations publiques ; 2025 : estimation du FMI). Les deux séries diffèrent par le périmètre et par la base du PIB et ne doivent pas être additionnées ni raccordées. Avant l'audit, la dette de 2023 était publiée à 74,4 % du PIB. Valeurs arrondies à une décimale."
+      },
+      "factbox": {
+        "title": "Repères : de l'audit au comité des créanciers",
+        "items": [
+          "12 février 2025 : la Cour des comptes porte la dette de l'administration centrale de 2023 à 99,7 % du PIB, contre 74,4 % publiés",
+          "Mai 2026 : le président Faye remplace Ousmane Sonko par Ahmadou Al Aminou Lo ; Sonko est élu président de l'Assemblée nationale",
+          "1er septembre 2026 : accord avec les services du FMI sur 2,2 milliards de dollars et lancement du plan de traitement de la dette",
+          "3 et 18 novembre 2026 : l'Assemblée rejette la loi de finances rectificative 2026 puis la première partie du budget 2027",
+          "Fin novembre 2026 : formation du comité des créanciers officiels",
+          "14 décembre 2026 : décret n° 2026-2809 mettant en vigueur la loi de finances 2027",
+          "13 mars 2027 : échéance d'environ 365 millions d'euros sur l'eurobond 2028"
+        ]
+      }
+    },
+    {
+      "heading": "Une assiette réduite à une fraction de la dette",
+      "paragraphs": [
+        "Le [bulletin statistique de la dette publique du troisième trimestre 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf), publié le 6 décembre par la direction de la dette du ministère des Finances, permet de mesurer ce que le plan de Dakar met sur la table. Sur 25 557 milliards de FCFA dus par l'administration centrale à la fin de septembre, la dette intérieure, libellée en franc CFA, s'élève à 8 682 milliards, 34,0 % du total. Les institutions multilatérales (Banque mondiale, Banque islamique de développement, Banque africaine de développement, FMI) détiennent 6 034 milliards, 23,6 %, et les institutions régionales comme la Banque ouest-africaine de développement 1 431 milliards. Restent la dette bilatérale (2 787 milliards), les crédits à l'exportation (1 297 milliards) et la dette commerciale extérieure (5 327 milliards), dont 2 679 milliards d'eurobonds et 999 milliards au titre des swaps de rendement total (TRS) conclus en 2025 avec des investisseurs étrangers.",
+        "Exim Bank of China, l'AFD, les eurobonds et les TRS, les quatre blocs autour desquels se jouera la négociation, totalisent 5 678 milliards de FCFA, 22,2 % de la dette de l'administration centrale. En y ajoutant les autres prêteurs bilatéraux, les crédits à l'exportation et les prêts bancaires commerciaux, l'assiette maximale du traitement atteint 9 411 milliards, 36,8 % de l'encours. Elle s'est rétrécie depuis le début de l'année : de la fin de 2025 à la fin de septembre 2026, la dette intérieure a augmenté de 684 milliards (+8,5 %) tandis que la dette extérieure reculait de 539 milliards (−3,1 %). L'État rembourse ses créanciers extérieurs avec de l'argent levé sur le marché régional, et l'encours de ses bons du Trésor, titres de moins d'un an, est passé de 860 à 1 352 milliards en neuf mois. La part de la dette que le plan protège grandit à mesure que la négociation tarde.",
+        "Patrick Bolton, professeur à l'université Columbia et à l'Imperial College de Londres, et Olivier Jeanne, professeur à l'université Johns Hopkins, ont formalisé en 2009 la logique de ce partage : en l'absence de tribunal des faillites pour les États, chaque créancier a intérêt à rendre sa créance difficile à restructurer, par sa forme juridique, son statut ou les garanties qui l'accompagnent, et la dette qui demeure restructurable supporte alors toute la charge de l'ajustement[^2]. Le traitement préférentiel des multilatéraux, qui prêtent quand les autres se retirent, s'explique par leur fonction de prêteur de dernier ressort. L'exclusion de la dette en franc CFA tient à la stabilité bancaire régionale. Chacune de ces exceptions a sa justification ; leur cumul a une conséquence arithmétique. Pour un même allègement en valeur actualisée, exigé par l'analyse de viabilité du FMI, plus l'assiette est étroite, plus la décote demandée à chacun des créanciers qui y restent est forte.",
+        "Deux catégories de créances n'ont toujours pas de statut clair dans le plan présenté par Dakar. Les TRS, que le ministère des Finances a [défendus en mars 2026](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs) parce qu'ils lui coûtaient environ 7 % par an contre 11 à 12 % sur les eurobonds, sont des contrats bilatéraux avec des banques et des institutions financières, dont Africa Finance Corporation et Société Générale, dont les conditions détaillées n'ont pas été publiées. Les porteurs d'eurobonds refuseront de subir une décote si ces swaps, conclus après la révélation de la dette cachée, sont épargnés. Les institutions régionales, pour lesquelles Dakar a [proposé un comité distinct](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/), posent la même question sous une autre forme. Si la Banque ouest-africaine de développement et ses homologues obtiennent le traitement des multilatéraux, l'assiette perd encore 1 431 milliards de FCFA, et la part du fardeau qui revient aux créanciers privés s'alourdit d'autant."
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "stacked",
+        "title": "Dette en franc CFA et dette des institutions multilatérales et régionales : près des deux tiers de l'encours hors du traitement (part de l'encours de l'administration centrale, %)",
+        "unit": "%",
+        "labelWidth": 90,
+        "legend": [
+          "Dette intérieure en FCFA (exclue)",
+          "Multilatéraux et institutions régionales",
+          "Bilatéraux (dont Chine et France)",
+          "Eurobonds",
+          "TRS",
+          "Autres commerciaux et crédits à l'exportation"
+        ],
+        "tones": [
+          "f",
+          "d",
+          "a",
+          "c",
+          "e",
+          "b"
+        ],
+        "items": [
+          {
+            "label": "Fin 2025",
+            "values": [
+              7998,
+              7307.5,
+              2829.7,
+              2929.1,
+              998.9,
+              3349.5
+            ]
+          },
+          {
+            "label": "Mars 2026",
+            "values": [
+              8238.7,
+              7322.8,
+              2810.7,
+              2679.2,
+              998.9,
+              3298.3
+            ]
+          },
+          {
+            "label": "Juin 2026",
+            "values": [
+              8539.5,
+              7362.9,
+              2780,
+              2679.2,
+              998.9,
+              3109.3
+            ]
+          },
+          {
+            "label": "Sept. 2026",
+            "values": [
+              8681.7,
+              7464.6,
+              2787.4,
+              2679.2,
+              998.9,
+              2945.3
+            ]
+          }
+        ],
+        "note": "Source : ministère des Finances et du Budget du Sénégal, direction générale du financement et de la dette (DGFD), [Bulletin statistique trimestriel de la dette publique, troisième trimestre 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf), 6 décembre 2026, tableaux 1 et 5 bis ; encours de l'administration centrale estimés à taux de change constant, hors dette parapublique et hors arriérés intérieurs. Le segment « Autres commerciaux et crédits à l'exportation » est calculé par l'auteur par différence entre la dette extérieure et les autres segments. Au 30 septembre 2026, Exim Bank of China détient 1 135,4 milliards de FCFA et l'AFD 864,4 milliards au sein des créances bilatérales ; les multilatéraux 6 034,0 milliards et les institutions régionales 1 430,6 milliards.  Parts calculées par l'auteur à partir des encours en milliards de FCFA.",
+        "percent": true
+      }
+    },
+    {
+      "heading": "Le franc CFA, frontière du traitement",
+      "paragraphs": [
+        "Les banques de l'Union monétaire ouest-africaine détenaient [23 651 milliards de FCFA de titres publics](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537) à la fin de 2025, 16,6 % de plus qu'un an plus tôt. Les titres de l'État sénégalais pèsent environ 12 % des actifs des banques sénégalaises, un montant proche de leurs fonds propres, et jusqu'à 7 % des actifs de certaines banques ivoiriennes, des proportions que Fitch a [chiffrées en juin 2026](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines) en prévenant que les bons du Trésor seraient selon elle exclus de toute restructuration en monnaie locale. Le 9 septembre, à l'issue du comité de politique monétaire, le gouverneur de la BCEAO, Jean-Claude Kassi Brou, a [demandé que le traitement de la dette sénégalaise permette](https://fr.allafrica.com/stories/202609110076.html) de « préserver la stabilité du marché financier régional ». La banque centrale ne fixe pas le périmètre de la restructuration, mais elle refinance les banques qui détiennent ces titres et accepte une partie d'entre eux en garantie de ses prêts.",
+        "Nicola Gennaioli, Alberto Martin et Stefano Rossi, économistes à l'université Bocconi et au Centre de recherche en économie internationale de Barcelone, ont mis en évidence en 2014 que le coût d'un défaut passe en grande partie par les banques nationales : plus elles détiennent de titres publics, plus un défaut détruit leurs fonds propres et réduit le crédit qu'elles accordent aux entreprises, et plus l'État a intérêt à payer[^3]. Leur raisonnement porte sur un pays doté de sa propre monnaie et de son propre système bancaire. Dans l'UMOA, les titres sénégalais sont détenus par des banques de huit pays qui partagent une banque centrale. Une décote sur la dette en franc CFA ferait supporter une partie du coût à des banques ivoiriennes, béninoises ou burkinabè, puis à leurs emprunteurs, et le gouvernement sénégalais n'en paierait qu'une fraction. L'exclusion relève donc autant de l'Union que de Dakar, et elle protège un bien commun régional : la valeur des titres publics utilisés comme garantie sur le marché interbancaire.",
+        "En février 2023, trois mois avant la formation de son comité officiel, le Ghana a [échangé 83 milliards de cedis d'obligations intérieures](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf), 85 % de l'encours éligible, puis a conclu l'accord avec ce comité en huit mois, ce qui fournit le contre-argument le plus sérieux à cette lecture. Une restructuration intérieure n'a donc pas empêché un calendrier rapide, et elle a élargi l'assiette au lieu de la réduire. La comparaison a toutefois ses limites. La Banque du Ghana pouvait apporter des liquidités aux banques ghanéennes touchées par l'échange sans arbitrer entre plusieurs États ; la BCEAO, elle, ne peut soutenir les détenteurs de titres sénégalais sans faire porter le risque à toute l'Union. S&P a jugé en septembre que les engagements en monnaie locale [pourraient être entraînés](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) dans un traitement plus large. Ce risque existe si l'analyse de viabilité du FMI conclut que l'allègement extérieur ne suffit pas.",
+        "Sur les neuf premiers mois de 2026, le Sénégal a émis 2 489 milliards de FCFA de titres publics et en a remboursé 3 151, dont 1 269 milliards de dette extérieure : la dette en franc CFA est devenue sa source de financement marginale. La dette régionale [pèse près de 58 % du service de la dette](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) inscrit au budget rectificatif de 2026. Le raccourcissement des maturités, avec des bons du Trésor en hausse de 57 % depuis janvier, accroît les besoins de refinancement de chaque trimestre et rend l'État dépendant de l'appétit des banques régionales, en mesure d'exiger une prime de un émetteur dont la dette extérieure est en restructuration. Protéger la dette intérieure suppose de continuer à la servir intégralement, alors même que l'assiette extérieure supporte une décote. Les porteurs d'eurobonds le savent et le feront valoir au moment de l'évaluation de la comparabilité."
+      ]
+    },
+    {
+      "heading": "Pékin et Paris, deux créanciers aux intérêts distincts",
+      "paragraphs": [
+        "Exim Bank of China détient 40,7 % de la dette bilatérale du Sénégal à la fin de septembre 2026 et l'AFD 31,0 %, deux parts qui en font les deux premiers prêteurs bilatéraux du pays. Si la coprésidence se confirme, la Chine et la France présideront ensemble leur quatrième comité africain du Cadre commun après ceux de la Zambie, de l'Éthiopie et du Ghana ; au Tchad, la France coprésidait avec l'Arabie saoudite. Le secrétariat du Club de Paris est hébergé par la direction générale du Trésor à Paris. La répétition du même duo a réduit le temps nécessaire pour s'entendre sur la procédure, qui avait pesé dans les retards zambiens de 2021-2022. Elle ne règle pas la question de fond, qui reste la répartition de l'effort entre créanciers officiels et privés.",
+        "Anna Gelpern, professeure de droit à l'université Georgetown, et quatre coauteurs, dont Christoph Trebesch, de l'Institut de Kiel pour l'économie mondiale, ont établi en 2023, à partir de cent contrats de prêt chinois à des gouvernements étrangers, que ces contrats contiennent souvent des clauses de confidentialité, des comptes de garantie contrôlés par le prêteur et des clauses excluant la dette de toute restructuration collective dans le cadre du Club de Paris[^4]. La participation de Pékin à des comités coprésidés avec Paris est donc une adaptation de sa pratique, pas une continuité. Elle obéit à un intérêt précis : être reconnu comme un créancier coopératif, tout en limitant les pertes en valeur actualisée de ses banques publiques. Dans le cas zambien, le ministère chinois des Affaires étrangères a [réclamé](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm) que tous les créanciers agissent selon le principe « common action and fair burden », formule qui visait autant les porteurs d'obligations que les banques multilatérales.",
+        "Le traitement officiel accordé à la Zambie, [publié par le Club de Paris](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html), a reposé sur l'allongement des maturités et la baisse des taux plutôt que sur une réduction du principal, une forme d'allègement qui ménage les bilans des créanciers publics et qui convient aux banques chinoises. Le même schéma est probable pour le Sénégal. Il a une implication directe pour les eurobonds : la comparabilité ne se mesure pas seulement en décote nominale, et un créancier officiel qui allonge de vingt ans une créance à taux bonifié consent en valeur actualisée un effort que les porteurs privés devront égaler, souvent par une décote sur le principal. Pékin et Paris ont donc, au sein du comité, un intérêt commun qui dépasse leur rivalité ailleurs sur le continent : faire porter aux créanciers privés une part au moins proportionnelle de l'allègement.",
+        "Depuis la [réforme du 21 décembre 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france), les réserves de change de la BCEAO ne sont plus centralisées au Trésor français et la France s'est retirée des instances de gouvernance de l'Union, mais elle reste garante financière de la parité entre le franc CFA et l'euro, une position sans équivalent du côté chinois. Elle est ainsi créancière, par l'AFD, de la dette que le comité traitera, et garante de la monnaie dans laquelle est libellée la dette que le plan exclut. Une crise bancaire régionale provoquée par une extension du traitement à la dette en franc CFA mettrait cette garantie à l'épreuve, ce qui donne à Paris une raison de défendre le périmètre retenu par Dakar. Le gouvernement français négocie en outre avec un pays dont le parti majoritaire à l'Assemblée a bâti une partie de son discours sur la critique de la présence française, et chaque concession sera lue à Dakar sous cet angle."
+      ]
+    },
+    {
+      "heading": "La comparabilité de traitement, variable qui fixera la durée",
+      "paragraphs": [
+        "Le texte du Cadre commun pose la règle sans ambiguïté : un pays qui signe un protocole d'accord avec ses créanciers officiels « sera tenu de demander à tous ses autres créanciers officiels bilatéraux et à ses créanciers privés un traitement au moins aussi favorable ». L'évaluation, précise [le même document](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf), repose sur les changements du service nominal de la dette, de la valeur actuelle nette du stock et de la durée des créances traitées. Trois critères laissent une marge d'interprétation considérable, car un allongement de maturité peut équivaloir, en valeur actualisée, à une décote nominale, suivant le taux d'actualisation retenu. Les analyses de viabilité du FMI pour les pays à faible revenu actualisent à 5 %, alors que les fonds d'investissement raisonnent aux rendements de marché de titres en détresse ; le même accord peut donc paraître généreux aux premiers et insuffisant aux seconds, et c'est dans cet écart que se jouent la plupart des mois de négociation.",
+        "Rohan Pitchford, de l'Université nationale australienne, et Mark Wright, alors à l'université de Californie à Los Angeles, ont soutenu dans un modèle publié en 2012 que les restructurations souveraines s'allongent parce que chaque créancier gagne à retarder son accord pour obtenir de meilleures conditions que les autres, au risque de laisser une partie d'entre eux hors de l'accord final[^5]. Le dispositif proposé par Dakar en octobre, avec [quatre comités parallèles](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/) pour les bilatéraux, les porteurs d'obligations, les banques commerciales et les institutions régionales, multiplie ces positions d'attente, et le FMI a rappelé qu'il n'existait qu'un seul Cadre commun. Le gouvernement espère gagner du temps en menant les discussions de front ; il crée aussi quatre interlocuteurs qui ont chacun intérêt à conclure après les autres, une fois connu ce que les autres ont cédé.",
+        "Le 29 janvier 2026, le comité officiel de l'Éthiopie a [jugé non conforme](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/) à la comparabilité un premier accord conclu avec les porteurs de son eurobond, qui comportait pourtant une décote de 15 %. Le second, [conclu le 29 juin](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/) avec une décote de 12 % seulement, mais une échéance plus courte et le règlement des intérêts impayés, a été [jugé conforme](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/) à ce stade le 31 juillet. La décote nominale n'était donc pas le critère décisif. Les porteurs ghanéens ont accepté une [décote nominale de 37 %](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf) sur 13 milliards de dollars d'obligations ; les porteurs zambiens ont échangé [3,98 milliards de dollars de créances contre 3,05 milliards](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework) de nouveaux titres, une réduction de l'ordre de 23 % calculée sur ces montants. Avec des eurobonds sénégalais qui cotent autour de 50 cents depuis septembre, les investisseurs anticipent un effort supérieur à celui de l'Éthiopie.",
+        "Face au comité officiel, un [groupe d'au moins huit gestionnaires de fonds](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html), conseillé par White & Case puis Alvarez & Marsal, détiendrait environ 42 % des eurobonds en circulation. Les banques commerciales, dont Standard Chartered, Société Générale, Crédit Agricole CIB et MUFG, ont constitué leur propre comité. Les créanciers privés devaient recevoir 62 % des paiements de la dette extérieure du Sénégal en 2026 dans les [projections de Debt Justice et du FRAPP](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf), établies à partir des statistiques de la Banque mondiale, ce qui explique l'insistance de Pékin et de Paris sur leur contribution. Les porteurs ont pour eux un argument que les précédents africains ne leur offraient pas : ils ont acheté sur la base de chiffres faux, et une partie de la dette dissimulée était due à des créanciers bilatéraux. Ils feront valoir que les prêteurs officiels qui ont accepté des financements non déclarés ne peuvent exiger d'eux un effort supérieur au leur."
+      ]
+    },
+    {
+      "heading": "Le verrou de Dakar : des budgets sans majorité",
+      "paragraphs": [
+        "En mai 2026, le président Faye a [limogé son Premier ministre Ousmane Sonko](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/) et nommé à sa place Ahmadou Al Aminou Lo, banquier central de carrière. Le Pastef, parti fondé par Sonko, détient 130 des 165 sièges de l'Assemblée nationale, que Sonko préside depuis. L'Assemblée a rejeté la loi de finances rectificative de 2026 le 3 novembre par une question préalable, puis la [première partie du budget 2027](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html) le 18 novembre. Le président a mis en vigueur la loi rectificative par [décret le 19 novembre](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/), avec un déficit de 7,6 % du PIB et 555 milliards de FCFA d'investissements en moins, puis le budget 2027 par le [décret n° 2026-2809 du 14 décembre](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html), en invoquant l'article 68 de la Constitution, qui permet cette procédure lorsque le Parlement n'a pas voté le projet dans le délai de soixante jours.",
+        "Le décret satisfait la condition formelle posée par le FMI sans régler la question qui se posera à chaque revue semestrielle d'un programme de trois ans. Les députés ont adopté une [résolution contestant le décret](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/) sur la loi rectificative, et Ousmane Sonko a [qualifié de déshonorante](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) la restructuration exigée par le FMI, qu'il juge contraire à la souveraineté du pays. Un ajustement budgétaire qui passe par décret engage l'exécutif, pas la représentation nationale. Les créanciers qui accepteront une décote en échange d'engagements de consolidation savent qu'une majorité parlementaire hostile peut refuser les lois fiscales, bloquer les ratifications d'accords de prêt et faire de chaque mesure d'économie un sujet de conflit entre la présidence et l'Assemblée. Une motion de censure contre le gouvernement Lo, que le Pastef a les voix de voter, interromprait en outre la négociation au moment où le comité officiel et les porteurs attendent un interlocuteur stable. Ce risque politique, absent des analyses de viabilité, entrera dans le prix qu'ils exigeront.",
+        "Le choix qui se présente à Dakar d'ici au 13 mars est double. Le premier porte sur l'échéance de l'eurobond 2028 : la payer préserve la réputation d'un débiteur qui n'a jamais fait défaut, mais transfère environ 240 milliards de FCFA à des créanciers auxquels il demandera ensuite une décote, au moment où chaque franc de réserve compte. Le second porte sur la transparence de l'assiette. Publier les conditions des TRS et le traitement prévu pour les institutions régionales ôterait aux porteurs d'eurobonds leur meilleur argument dilatoire et permettrait au comité officiel d'évaluer la comparabilité sur des bases connues de tous. Les précédents du Cadre commun suggèrent que la lenteur est venue moins de la procédure que des asymétries d'information entre créanciers. Le gouvernement sénégalais, dont la crise est née d'une information dissimulée, a les moyens de lever ces asymétries plus vite que ses prédécesseurs."
+      ]
+    },
+    {
+      "heading": "Scénarios",
+      "paragraphs": [],
+      "scenarios": [
+        {
+          "level": "most",
+          "title": "Un programme approuvé, une négociation privée qui dépasse l'échéance de mars",
+          "text": "Le conseil du FMI approuve le programme fin décembre ou en janvier et un premier décaissement intervient. Le Sénégal paie l'échéance du 13 mars 2027 en mobilisant ce décaissement et le marché régional. Le protocole d'accord avec le comité officiel, fondé sur des allongements de maturité, est signé au second semestre 2027 ; l'accord avec les porteurs d'eurobonds suit plusieurs mois plus tard, après au moins un avis de comparabilité défavorable. La dette en franc CFA reste hors du traitement, au prix d'émissions courtes et coûteuses sur le marché de l'UMOA."
+        },
+        {
+          "level": "less",
+          "title": "Une offre d'ensemble qui raccourcit la négociation",
+          "text": "Dakar publie les conditions des TRS et fixe le sort des institutions régionales avant le printemps, puis présente simultanément au comité officiel et aux créanciers privés une offre fondée sur les paramètres du FMI. Les coprésidents chinois et français valident rapidement la comparabilité d'un échange d'eurobonds combinant décote modérée et allongement. L'accord de principe avec le comité intervient avant l'été 2027 et les eurobonds remontent nettement au-dessus de 50 cents."
+        },
+        {
+          "level": "least",
+          "title": "Une suspension de paiement sous la pression de l'Assemblée",
+          "text": "Le conflit entre la présidence et le Pastef s'étend aux lois fiscales ou à une motion de censure contre le gouvernement Lo. La première revue du programme est retardée, le décaissement attendu ne vient pas et le Sénégal suspend le paiement de mars 2027. Le défaut formel aggrave la décote exigée par les marchés, les banques de l'UMOA réduisent leurs souscriptions de titres sénégalais et la BCEAO doit soutenir leur liquidité, ce qui pose la question d'un traitement de la dette en franc CFA."
+        }
+      ]
+    },
+    {
+      "heading": "Sources",
+      "paragraphs": [
+        "[Ministère des Finances et du Budget du Sénégal (DGFD), Bulletin statistique trimestriel de la dette publique, T3 2026, 6 décembre 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf) | [Ministère des Finances et du Budget du Sénégal, lancement du Plan de traitement de la dette du Sénégal (PTDS), 1er septembre 2026](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds) | [Ministère des Finances et du Budget du Sénégal, clarification sur les opérations de type TRS, 24 mars 2026](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs) | [FMI, communiqué de presse n° 26/282, accord au niveau des services sur une facilité élargie de crédit avec le Sénégal, 1er septembre 2026](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement) | [FMI, communiqué de presse n° 25/360, fin de la visite des services au Sénégal, 6 novembre 2025](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md) | [CNBC Africa (Reuters), Senegal's bilateral lenders form official creditor committee, 3 décembre 2026](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say) | [Le Soleil, le président Diomaye Faye met la loi de finances 2027 en vigueur par décret, 14 décembre 2026](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/) | [Dakaractu, LFI 2027 mise en vigueur par décret, 15 décembre 2026](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html) | [Dakaractu, le Conseil d'administration du FMI devrait examiner le programme le 22 décembre, 14 décembre 2026](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html) | [ModernGhana (Reuters), IMF chalks out roadmap for approval of Senegal's programme, 11 décembre 2026](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp) | [Al Jazeera, Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout, 15 décembre 2026](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) | [Dakaractu, le projet de loi de finances 2027 rejeté par 126 voix contre 18, 18 novembre 2026](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html) | [Benin Web TV, Diomaye Faye met en vigueur la LFR 2026 par décret, 19 novembre 2026](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/) | [Africanews, Faye replaces Sonko with economist PM, 26 mai 2026](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/) | [Le Journal de l'Économie sénégalaise via AllAfrica, échéancier des eurobonds du Sénégal, 30 novembre 2026](https://fr.allafrica.com/stories/202612020349.html) | [Le Soleil, audit des finances publiques : le rapport de la Cour des comptes, 13 février 2025](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/) | [Financial Afrik, la Cour des comptes publie des chiffres sur la dette publique, 12 février 2025](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique) | [Financial Afrik, dette cachée, dette non déclarée, dette odieuse, 19 juin 2026](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/) | [FinDevLab, dette extérieure publique non déclarée du Sénégal, 8 décembre 2025](https://findevlab.org/?p=34541) | [FMI, dette brute des administrations publiques du Sénégal (% du PIB), via FRED](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT) | [TimesLIVE (Reuters), Senegal aims for rapid debt fix under enhanced version of G20 mechanism, 13 octobre 2026](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/) | [Polity (Reuters), Senegal's $44bn debt dilemma, 29 septembre 2026](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) | [Dakaractu (Reuters), les détenteurs d'obligations s'organisent, 10 septembre 2026](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html) | [Sika Finance, titres publics détenus par les banques de l'UMOA en 2025 (rapport annuel de la BCEAO)](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537) | [EcoMatin, Fitch et les banques ouest-africaines exposées à la dette sénégalaise, 26 juin 2026](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines) | [Le Journal de l'Économie sénégalaise via AllAfrica, comité de politique monétaire de la BCEAO, 10 septembre 2026](https://fr.allafrica.com/stories/202609110076.html) | [Direction générale du Trésor, réforme de la coopération monétaire entre l'UEMOA et la France, 23 décembre 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france) | [Debt Justice et FRAPP, Senegal: private creditor profit, avril 2026](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf) | [G20 et Club de Paris, Cadre commun pour le traitement de la dette au-delà de l'ISSD, novembre 2020](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf) | [Club de Paris, Cadre commun et leçons tirées](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html) | [Club de Paris, fiche Ghana](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html) | [Club de Paris, fiche Zambie](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html) | [Club de Paris, fiche Tchad](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html) | [Club de Paris, fiche Éthiopie](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html) | [FMI, communiqué n° 23/147 sur le comité des créanciers du Ghana, 12 mai 2023](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana) | [FMI, communiqué n° 23/151, programme du Ghana, 17 mai 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana) | [FMI, communiqué n° 22/282 sur le comité des créanciers de la Zambie, 30 juillet 2022](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework) | [FMI, communiqué n° 22/297, programme de la Zambie, 31 août 2022](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia) | [FMI, communiqué n° 21/375, programme du Tchad, 10 décembre 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad) | [FMI, communiqué n° 24/291, programme de l'Éthiopie, 29 juillet 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr) | [Ministère des Finances du Ghana, résultats de l'échange de dette intérieure, 14 février 2023](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf) | [Ministère des Finances du Ghana, achèvement des sollicitations de consentement sur les eurobonds, 3 octobre 2024](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf) | [CNBC Africa (Reuters), Zambia strikes preliminary deal on $3 bln international bond rework, 25 mars 2024](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework) | [Ministère éthiopien des Finances, avis de non-conformité du comité officiel, 29 janvier 2026](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/) | [Ministère éthiopien des Finances, accord de principe avec les porteurs d'obligations, 29 juin 2026](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/) | [Ministère éthiopien des Finances, avis favorable de comparabilité, août 2026](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/) | [Zawya (Reuters), China calls on Zambia's creditors to take fair burden in debt restructuring](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm)"
+      ]
+    }
+  ],
+  "notes": [
+    "Michael Tomz, professeur de science politique à l'université Stanford (William Bennett Munro Professor) et chercheur au Stanford Institute for Economic Policy Research. Reputation and International Cooperation: Sovereign Debt across Three Centuries, Princeton, Princeton University Press, 2007.",
+    "Patrick Bolton, économiste français, professeur à l'université Columbia et à l'Imperial College Business School (Londres) ; Olivier Jeanne, économiste français, professeur à l'université Johns Hopkins et chercheur associé au Peterson Institute for International Economics. « Structuring and Restructuring Sovereign Debt: The Role of Seniority », Review of Economic Studies, vol. 76, n° 3, 2009, p. 879-902.",
+    "Nicola Gennaioli, professeur de finance à l'université Bocconi (Milan) ; Alberto Martin, chercheur au Centre de recherche en économie internationale (CREi) et professeur à l'université Pompeu Fabra (Barcelone) ; Stefano Rossi, professeur de finance à l'université Bocconi. « Sovereign Default, Domestic Banks, and Financial Institutions », Journal of Finance, vol. 69, n° 2, 2014, p. 819-866.",
+    "Anna Gelpern, professeure de droit et de finance internationale au Georgetown University Law Center ; Sebastian Horn, économiste à la Banque mondiale ; Scott Morris, alors chercheur au Center for Global Development ; Brad Parks, directeur exécutif d'AidData (College of William & Mary) ; Christoph Trebesch, professeur à l'université de Kiel et directeur de recherche à l'Institut de Kiel pour l'économie mondiale. « How China Lends: A Rare Look into 100 Debt Contracts with Foreign Governments », Economic Policy, vol. 38, n° 114, 2023, p. 345-416.",
+    "Rohan Pitchford, professeur à la Research School of Economics de l'Université nationale australienne ; Mark L. J. Wright, alors professeur d'économie à l'université de Californie à Los Angeles, devenu ensuite économiste dans le Système fédéral de réserve des États-Unis. « Holdouts in Sovereign Debt Restructuring: A Theory of Negotiation in a Weak Contractual Environment », Review of Economic Studies, vol. 79, n° 2, 2012, p. 812-837."
+  ]
+},
+{
   "id": 12,
   "day": "19",
   "month": "NOV",
@@ -3586,6 +3887,307 @@ const BULLETINS_FR = [
 ];
 
 const BULLETINS_EN = [
+{
+  "id": 13,
+  "day": "19",
+  "month": "DEC",
+  "year": "2026",
+  "title": "Senegal's debt: Beijing and Paris at the same table, over a fifth of what Dakar owes",
+  "excerpt": "Senegal's bilateral creditors formed a committee at the end of November that China and France are expected to co-chair, and the 2027 budget took effect by decree on 14 December. The IMF programme can now go to the Fund's board. The restructuring that follows will cover only a fraction of the state's debt: the burden shifts to eurobond holders, and comparability of treatment, more than Sino-French rivalry, will determine how long it lasts.",
+  "tags": [
+    "Sovereign debt",
+    "Senegal",
+    "China",
+    "France",
+    "IMF",
+    "G20 Common Framework",
+    "Paris Club",
+    "Eurobonds",
+    "WAEMU",
+    "BCEAO"
+  ],
+  "category": "Global Geopolitics",
+  "nutshell": [
+    "At the end of November 2026, Senegal's bilateral creditors formed an official committee that China and France are expected to co-chair; with the 2027 budget brought into force by decree on 14 December, the IMF board can take up a $2.2 billion programme, possibly as early as 22 December",
+    "Dakar's plan leaves out CFA franc debt (34% of central government debt), and the Common Framework leaves out multilateral debt (24%): Exim Bank of China, the AFD, the eurobonds and the swaps add up to only 22% of the stock, so the burden falls mainly on private creditors",
+    "In the four earlier Common Framework cases, the IMF approved its programme between a few days and 34 months after the committee was formed, but agreement with official creditors took 8 to 42 months; Senegal is negotiating against a €365 million payment due on 13 March 2027 and a National Assembly that rejects its budgets"
+  ],
+  "content": [
+    {
+      "heading": null,
+      "paragraphs": [
+        "At the end of September 2026, Senegal's central government owed its creditors [CFAF 25,557 billion](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf), roughly $45 billion. Exim Bank of China held CFAF 1,135 billion of that and the Agence Française de Développement (AFD) CFAF 864 billion, 7.8% of the total between them. Yet it is China and France that are expected to co-chair the [official creditor committee formed at the end of November](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say), a line-up that neither the Paris Club secretariat nor Senegal's finance ministry has confirmed. The market took the news seriously: on 2 December the dollar eurobond maturing in 2048 gained 1.4 cents to 48.5 cents, its largest rise in three months.",
+        "Twelve days later, President Bassirou Diomaye Faye [brought the 2027 finance law into force by decree](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/), after the National Assembly had rejected its first part on 18 November by 126 votes to 18. The decree removes one of the three conditions that IMF spokesperson Julie Kozack [restated on 10 December](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp) for any board meeting on the $2.2 billion Extended Credit Facility [agreed at staff level on 1 September](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement). The other two, additional financing assurances and a waiver for the previous government's misreporting of debt, depend on the new committee and on the Fund itself. Three sources close to the talks put the board meeting [on 22 December](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html), a date on which the IMF has not commented.",
+        "Attention naturally falls on Beijing and Paris sitting at the same table, two powers that compete elsewhere in Africa. The question that will decide the cost and length of the restructuring is more mundane: what share of the debt does it cover, and who bears the burden? The [debt treatment plan](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds) that Dakar presented on 1 September excludes debt denominated in CFA francs, and debt owed to multilateral institutions falls outside the G20 Common Framework by convention. What remains is a Chinese state bank, a French agency, funds holding eurobonds and banks that entered into swaps with the state. The argument made here is that the Sino-French co-chairing, now routine under the Common Framework, will speed up access to the IMF, but that the narrowness of the base concentrates the effort on private creditors. Comparability of treatment among those creditors, and then the ability of Senegal's executive to get its budgets accepted, will set the timetable."
+      ]
+    },
+    {
+      "heading": "From committee to IMF board, the fast part of the timetable",
+      "paragraphs": [
+        "Under the Common Framework, adopted by the G20 and the Paris Club in November 2020, the official creditor committee performs two successive functions. It first gives the IMF financing assurances: a commitment to negotiate relief consistent with debt sustainability, without which the Fund cannot lend to a country whose debt is judged unsustainable. It then negotiates with the debtor a memorandum of understanding that sets the treatment of bilateral debt, and checks that other creditors make a comparable effort. The first step commits creditors to a principle and to parameters drawn from the IMF's debt sustainability analysis; once the committee is in place, it takes a few weeks. The second allocates losses among lenders with different contracts and mandates, and it is this step that has given the framework its reputation for slowness.",
+        "The [four countries that have requested a treatment](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html) under the framework all followed this sequence. Ghana secured board approval of its programme on [17 May 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana), five days after its committee, co-chaired by China and France, [delivered its assurances to the IMF](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana); the agreement in principle with that same committee came only on 12 January 2024. In Zambia, the committee formed on 16 June 2022 [provided its assurances on 30 July](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework), the board [approved the programme on 31 August](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia), and the agreement in principle had to wait until June 2023. In Chad, the board decided on [10 December 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad), eight months after the formation of a committee co-chaired by France and Saudi Arabia, and the agreement followed in November 2022. Ethiopia, where the Tigray war suspended discussions, obtained its programme only in [July 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr) and its agreement in principle in March 2025, forty-two months after its committee was set up.",
+        "Senegal enters this sequence with one distinguishing feature: it has not yet missed a payment. It [repaid €333.3 million](https://fr.allafrica.com/stories/202612020349.html) of principal on the 2028 eurobond on 13 March 2026 and paid the coupon on the 2033 eurobond on 23 November. The next heavy payment falls due on 13 March 2027, about €365 million on the same bond. Zambia and Ghana had suspended external debt service before opening negotiations and so were bargaining against no deadline. Dakar, which wants a “compressed” timetable and consultations run in parallel with every class of creditor, must instead decide by March whether to pay a private creditor from whom it will then seek a haircut, or to stop paying in the middle of the negotiation. Each payment made draws down available reserves and transfers value to the holders of the bonds closest to maturity."
+      ],
+      "figure": {
+        "after": 2,
+        "kind": "pairs",
+        "title": "Under the Common Framework, the IMF board comes quickly and the deal with official creditors much later (months elapsed since the official committee was formed)",
+        "unit": "months",
+        "labelWidth": 90,
+        "legend": [
+          "IMF board approval of the programme",
+          "Agreement in principle with the official committee"
+        ],
+        "items": [
+          {
+            "label": "Ghana",
+            "a": 0.2,
+            "b": 8,
+            "aLabel": "0.2",
+            "bLabel": "8"
+          },
+          {
+            "label": "Zambia",
+            "a": 2.5,
+            "b": 12,
+            "aLabel": "2.5",
+            "bLabel": "12"
+          },
+          {
+            "label": "Chad",
+            "a": 8,
+            "b": 19,
+            "aLabel": "8",
+            "bLabel": "19"
+          },
+          {
+            "label": "Ethiopia",
+            "a": 34,
+            "b": 42,
+            "aLabel": "34",
+            "bLabel": "42"
+          }
+        ],
+        "note": "Sources: committee formation and agreement-in-principle dates, Paris Club country pages ([Ghana](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html), [Zambia](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html), [Chad](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html), [Ethiopia](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html)); programme approval dates, IMF press releases ([Ghana, 17 May 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana); [Zambia, 31 August 2022](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia); [Chad, 10 December 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad); [Ethiopia, 29 July 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr)). Durations calculated by the author in months, rounded, between the formation of the committee (Chad 15 April 2021, Ethiopia 16 September 2021, Zambia 16 June 2022, Ghana 12 May 2023) and each step. For Senegal, the committee was formed at the end of November 2026; the IMF board has not yet ruled."
+      }
+    },
+    {
+      "heading": "A crisis set off by the revision of the public accounts",
+      "paragraphs": [
+        "On 12 February 2025, Senegal's Court of Auditors [published its audit](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/) of public finances from 2019 to 31 March 2024. It puts central government debt at CFAF 18,559 billion at the end of 2023, or 99.7% of GDP, against 74.4% in the statistics published until then, and recalculates the 2023 deficit at 12.3% of GDP. The Court identifies CFAF 2,517 billion of bank debt contracted outside the budget framework. The IMF, which had [suspended the $1.8 billion programme](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) agreed in 2023 with Macky Sall's government, later raised its own figure to [about 132% of GDP at the end of 2024](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md) for the public sector as a whole, including four points of domestic arrears still under audit. The two series do not cover the same scope; both describe a debt that grew by eight to ten points of GDP a year from 2019 onwards without the official statistics showing it.",
+        "Drawing on three centuries of sovereign debt, the political scientist Michael Tomz, a professor at Stanford University, showed in 2007 that investors judge a default by its causes: they forgive fairly quickly one that follows a visible external shock, such as a fall in commodity prices or a war, and punish more lastingly one that reveals bad faith[^1]. Zambia and Ghana restructured after the pandemic and the dollar's surge of 2022. Senegal is restructuring because its public accounts were false. The waiver the IMF board must grant bears the mark of this: before lending again, the Fund must establish that the misreporting has been corrected and that measures are in place to prevent a repeat. For private creditors, the practical consequence is that the price of a deal will also depend on how far they trust the new statistics, and not just on the repayment capacity that the sustainability analysis attributes to the country.",
+        "The amount of hidden debt varies with the scope chosen, which complicates the negotiation. The IMF spoke of about [$7 billion in March 2025](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/); rating agencies now work with a figure close to $13 billion, which includes liabilities of the whole public sector. On external debt alone, the undeclared portion in 2023 [reached $5.5 billion](https://findevlab.org/?p=34541), 16% of GDP, in the World Bank's International Debt Statistics, of which about $1 billion was owed to China and $500 million to France. The two likely co-chairs of the committee therefore also lent beyond what Dakar was declaring. They cannot present themselves as victims of the concealment in the way eurobond holders can, since those investors bought bonds on the strength of prospectuses whose debt figures were wrong."
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "line",
+        "title": "Revised debt rises by 34 points of GDP from 2019 to 2023 and exceeds 100% of GDP on the IMF measure from 2022 (% of GDP)",
+        "unit": "%",
+        "x": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "series": [
+          {
+            "name": "Central government, Court of Auditors",
+            "values": [
+              65.6,
+              75.5,
+              83.6,
+              86.6,
+              99.7,
+              null,
+              null
+            ],
+            "tone": "a"
+          },
+          {
+            "name": "General government, IMF",
+            "values": [
+              null,
+              null,
+              null,
+              105,
+              118.4,
+              128.4,
+              122.9
+            ],
+            "tone": "c"
+          }
+        ],
+        "yMin": 50,
+        "labelAll": true,
+        "note": "Sources: Court of Auditors of Senegal, Report on the state of public finances, fiscal years 2019 to 31 March 2024, 12 February 2025, via [Financial Afrik](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique) (central government debt, GDP on a 2014 base); IMF, Regional Economic Outlook, series SENGGXWDGG01GDPPT distributed by the [Federal Reserve Bank of St. Louis (FRED)](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT), update of 22 January 2026 (general government gross debt; 2025: IMF estimate). The two series differ in coverage and GDP base and should be neither added together nor spliced. Before the audit, 2023 debt was reported at 74.4% of GDP. Values rounded to one decimal place."
+      },
+      "factbox": {
+        "title": "Key dates: from the audit to the creditor committee",
+        "items": [
+          "12 February 2025: the Court of Auditors puts 2023 central government debt at 99.7% of GDP, against 74.4% previously published",
+          "May 2026: President Faye replaces Ousmane Sonko with Ahmadou Al Aminou Lo; Sonko is elected president of the National Assembly",
+          "1 September 2026: staff-level agreement with the IMF on $2.2 billion and launch of the debt treatment plan",
+          "3 and 18 November 2026: the Assembly rejects the 2026 supplementary budget, then the first part of the 2027 budget",
+          "End of November 2026: the official creditor committee is formed",
+          "14 December 2026: Decree No. 2026-2809 brings the 2027 finance law into force",
+          "13 March 2027: payment of about €365 million due on the 2028 eurobond"
+        ]
+      }
+    },
+    {
+      "heading": "A treatment base reduced to a fraction of the debt",
+      "paragraphs": [
+        "The [public debt statistical bulletin for the third quarter of 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf), published on 6 December by the finance ministry's debt directorate, makes it possible to measure what Dakar's plan puts on the table. Of the CFAF 25,557 billion owed by central government at the end of September, domestic debt, denominated in CFA francs, amounts to CFAF 8,682 billion, 34.0% of the total. Multilateral institutions (World Bank, Islamic Development Bank, African Development Bank, IMF) hold CFAF 6,034 billion, 23.6%, and regional institutions such as the West African Development Bank CFAF 1,431 billion. That leaves bilateral debt (CFAF 2,787 billion), export credits (CFAF 1,297 billion) and external commercial debt (CFAF 5,327 billion), of which CFAF 2,679 billion is eurobonds and CFAF 999 billion relates to the total return swaps (TRS) concluded in 2025 with foreign investors.",
+        "Exim Bank of China, the AFD, the eurobonds and the TRS, the four blocks around which the negotiation will turn, total CFAF 5,678 billion, 22.2% of central government debt. Adding the other bilateral lenders, export credits and commercial bank loans brings the maximum base for the treatment to CFAF 9,411 billion, 36.8% of the stock. That base has shrunk since the start of the year: from the end of 2025 to the end of September 2026, domestic debt rose by CFAF 684 billion (+8.5%) while external debt fell by CFAF 539 billion (−3.1%). The state is repaying its external creditors with money raised on the regional market, and its stock of Treasury bills, securities with maturities of under a year, went from CFAF 860 billion to CFAF 1,352 billion in nine months. The share of the debt that the plan protects grows the longer the negotiation drags on.",
+        "Patrick Bolton, a professor at Columbia University and Imperial College London, and Olivier Jeanne, a professor at Johns Hopkins University, formalised the logic of this division in 2009: in the absence of a bankruptcy court for states, each creditor has an incentive to make its claim hard to restructure, through its legal form, its status or the collateral attached to it, and whatever debt remains restructurable then bears the whole burden of adjustment[^2]. The preferential treatment of the multilaterals, which lend when others pull back, follows from their role as lenders of last resort. The exclusion of CFA franc debt rests on regional banking stability. Each of these exceptions has its justification; taken together, they have an arithmetic consequence. For a given amount of relief in present value terms, as required by the IMF's sustainability analysis, the narrower the base, the deeper the haircut demanded of each creditor left inside it.",
+        "Two categories of claims still have no clear status in the plan presented by Dakar. The TRS, which the finance ministry [defended in March 2026](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs) on the grounds that they cost it about 7% a year against 11 to 12% on eurobonds, are bilateral contracts with banks and financial institutions, including Africa Finance Corporation and Société Générale, whose detailed terms have not been published. Eurobond holders will refuse to take a haircut if these swaps, concluded after the hidden debt came to light, are spared. The regional institutions, for which Dakar has [proposed a separate committee](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/), raise the same question in another form. If the West African Development Bank and its peers obtain the treatment given to multilaterals, the base loses a further CFAF 1,431 billion, and the share of the burden falling on private creditors grows by the same amount."
+      ],
+      "figure": {
+        "after": 1,
+        "kind": "stacked",
+        "title": "CFA franc debt and debt owed to multilateral and regional institutions: nearly two-thirds of the stock outside the treatment (share of central government debt, %)",
+        "unit": "%",
+        "labelWidth": 90,
+        "legend": [
+          "Domestic CFA franc debt (excluded)",
+          "Multilateral and regional institutions",
+          "Bilateral (including China and France)",
+          "Eurobonds",
+          "TRS",
+          "Other commercial and export credits"
+        ],
+        "tones": [
+          "f",
+          "d",
+          "a",
+          "c",
+          "e",
+          "b"
+        ],
+        "items": [
+          {
+            "label": "End-2025",
+            "values": [
+              7998,
+              7307.5,
+              2829.7,
+              2929.1,
+              998.9,
+              3349.5
+            ]
+          },
+          {
+            "label": "March 2026",
+            "values": [
+              8238.7,
+              7322.8,
+              2810.7,
+              2679.2,
+              998.9,
+              3298.3
+            ]
+          },
+          {
+            "label": "June 2026",
+            "values": [
+              8539.5,
+              7362.9,
+              2780,
+              2679.2,
+              998.9,
+              3109.3
+            ]
+          },
+          {
+            "label": "Sept. 2026",
+            "values": [
+              8681.7,
+              7464.6,
+              2787.4,
+              2679.2,
+              998.9,
+              2945.3
+            ]
+          }
+        ],
+        "note": "Source: Ministry of Finance and Budget of Senegal, Directorate General of Financing and Debt (DGFD), [Quarterly statistical bulletin of public debt, third quarter 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf), 6 December 2026, tables 1 and 5 bis; central government debt stock estimated at constant exchange rates, excluding parastatal debt and domestic arrears. The “Other commercial and export credits” segment is calculated by the author as the difference between external debt and the other segments. At 30 September 2026, Exim Bank of China held CFAF 1,135.4 billion and the AFD CFAF 864.4 billion within bilateral claims; the multilaterals held CFAF 6,034.0 billion and the regional institutions CFAF 1,430.6 billion.  Shares calculated by the author from stocks in CFAF billion.",
+        "percent": true
+      }
+    },
+    {
+      "heading": "The CFA franc as the boundary of the treatment",
+      "paragraphs": [
+        "Banks in the West African Monetary Union held [CFAF 23,651 billion of government securities](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537) at the end of 2025, 16.6% more than a year earlier. Senegalese government paper accounts for about 12% of Senegalese banks' assets, an amount close to their equity, and up to 7% of the assets of some Ivorian banks, proportions that Fitch [put into figures in June 2026](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines) while warning that, in its view, Treasury bills would be excluded from any local-currency restructuring. On 9 September, after the monetary policy committee meeting, BCEAO Governor Jean-Claude Kassi Brou [asked that the treatment of Senegal's debt](https://fr.allafrica.com/stories/202609110076.html) should “preserve the stability of the regional financial market”. The central bank does not set the scope of the restructuring, but it refinances the banks that hold these securities and accepts some of them as collateral for its lending.",
+        "Nicola Gennaioli, Alberto Martin and Stefano Rossi, economists at Bocconi University and the Centre de Recerca en Economia Internacional in Barcelona, showed in 2014 that much of the cost of a default runs through domestic banks: the more government bonds they hold, the more a default destroys their capital and cuts the credit they extend to firms, and the stronger the state's incentive to pay[^3]. Their reasoning applies to a country with its own currency and its own banking system. In the WAMU, Senegalese securities are held by banks in eight countries that share one central bank. A haircut on CFA franc debt would shift part of the cost onto Ivorian, Beninese or Burkinabè banks, and then onto their borrowers, with the Senegalese government bearing only a fraction of it. The exclusion is therefore as much the Union's affair as Dakar's, and it protects a regional public good: the value of the government securities used as collateral in the interbank market.",
+        "In February 2023, three months before its official committee was formed, Ghana [exchanged 83 billion cedis of domestic bonds](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf), 85% of the eligible stock, and then reached agreement with that committee within eight months, which offers the strongest counter-argument to this reading. A domestic restructuring did not prevent a fast timetable, and it widened the base instead of narrowing it. The comparison has its limits, however. The Bank of Ghana could provide liquidity to Ghanaian banks hit by the exchange without having to arbitrate between several states; the BCEAO cannot support holders of Senegalese securities without spreading the risk across the whole Union. S&P judged in September that local-currency obligations [could be drawn](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) into a broader treatment. That risk becomes real if the IMF's sustainability analysis concludes that external relief is not enough.",
+        "Over the first nine months of 2026, Senegal issued CFAF 2,489 billion of government securities and redeemed CFAF 3,151 billion, including CFAF 1,269 billion of external debt: CFA franc debt has become its marginal source of financing. Regional debt [makes up nearly 58% of the debt service](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) in the 2026 supplementary budget. Shorter maturities, with Treasury bills up 57% since January, raise refinancing needs every quarter and leave the state dependent on the appetite of regional banks, which are in a position to demand a premium from an issuer whose external debt is being restructured. Protecting domestic debt means continuing to service it in full while the external base takes a haircut. Eurobond holders know this and will press the point when comparability is assessed."
+      ]
+    },
+    {
+      "heading": "Beijing and Paris, two creditors with distinct interests",
+      "paragraphs": [
+        "Exim Bank of China held 40.7% of Senegal's bilateral debt at the end of September 2026 and the AFD 31.0%, shares that make them the country's two largest bilateral lenders. If the co-chairing is confirmed, China and France will jointly chair their fourth African committee under the Common Framework, after those for Zambia, Ethiopia and Ghana; in Chad, France shared the chair with Saudi Arabia. The Paris Club secretariat is housed in the French Treasury in Paris. Repeating the same pairing has cut the time needed to agree on procedure, which had contributed to Zambia's delays in 2021-2022. It does not settle the substantive question, which remains how the effort is divided between official and private creditors.",
+        "Anna Gelpern, a law professor at Georgetown University, and four co-authors, among them Christoph Trebesch of the Kiel Institute for the World Economy, established in 2023, from one hundred Chinese loan contracts with foreign governments, that these contracts often contain confidentiality clauses, collateral accounts controlled by the lender and clauses keeping the debt out of any collective restructuring in the Paris Club[^4]. Beijing's participation in committees co-chaired with Paris is therefore a change in its practice, not a continuation of it. It serves a precise interest: being recognised as a cooperative creditor while limiting the present-value losses of its state banks. In the Zambian case, China's foreign ministry [called](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm) on all creditors to act on the principle of “common action and fair burden”, a formula aimed as much at bondholders as at the multilateral banks.",
+        "Zambia's official treatment, [published by the Paris Club](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html), relied on longer maturities and lower interest rates rather than a cut in principal, a form of relief that spares the balance sheets of public creditors and suits Chinese banks. The same approach is likely for Senegal. It has a direct implication for the eurobonds: comparability is not measured by the nominal haircut alone, and an official creditor that extends a concessional loan by twenty years makes a present-value effort that private holders will have to match, often through a haircut on principal. Within the committee, Beijing and Paris therefore share an interest that outweighs their rivalry elsewhere on the continent: making private creditors bear at least a proportionate share of the relief.",
+        "Since the [reform of 21 December 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france), the BCEAO's foreign exchange reserves are no longer pooled at the French Treasury and France has withdrawn from the Union's governing bodies, but it remains the financial guarantor of the peg between the CFA franc and the euro, a position with no Chinese counterpart. France is thus a creditor, through the AFD, on the debt the committee will treat, and the guarantor of the currency in which the excluded debt is denominated. A regional banking crisis triggered by extending the treatment to CFA franc debt would put that guarantee to the test, which gives Paris a reason to defend the scope Dakar has chosen. The French government is also negotiating with a country whose majority party in the Assembly built part of its message on criticism of the French presence, and every concession will be read in Dakar in that light."
+      ]
+    },
+    {
+      "heading": "Comparability of treatment, the variable that will set the timetable",
+      "paragraphs": [
+        "The Common Framework text states the rule plainly: a country that signs a memorandum of understanding with its official creditors “will be required to seek from all its other official bilateral creditors and private sector creditors a treatment at least as favorable as the one agreed in the MoU”. [The same document](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf) specifies that “the assessment of comparable efforts will be based on the changes in nominal debt service, debt stock in net present value terms and duration of the treatment”. Three criteria leave considerable room for interpretation, because a maturity extension can be equivalent in present value to a nominal haircut, depending on the discount rate used. The IMF's sustainability analyses for low-income countries discount at 5%, whereas investment funds reason in terms of distressed market yields; the same deal can therefore look generous to the former and inadequate to the latter, and most of the months of negotiation are spent in that gap.",
+        "Rohan Pitchford of the Australian National University and Mark Wright, then at the University of California, Los Angeles, argued in a model published in 2012 that sovereign restructurings drag on because each creditor gains from holding back its consent to secure better terms than the others, at the risk of leaving some of them outside the final deal[^5]. The arrangement Dakar proposed in October, with [four parallel committees](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/) for bilateral lenders, bondholders, commercial banks and regional institutions, multiplies these wait-and-see positions, and the IMF has pointed out that there is only one Common Framework. The government hopes to save time by running the talks side by side; it also creates four counterparts that each have an interest in settling after the others, once they know what the others have conceded.",
+        "On 29 January 2026, Ethiopia's official committee [ruled that a first agreement](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/) with the holders of its eurobond did not meet the comparability requirement, even though it included a 15% haircut. The second, [reached on 29 June](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/) with a haircut of only 12% but a shorter maturity and settlement of unpaid interest, was [found compliant](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/) at that stage on 31 July. The nominal haircut was therefore not the deciding criterion. Ghana's bondholders accepted a [37% nominal haircut](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf) on $13 billion of bonds; Zambia's exchanged [$3.98 billion of claims for $3.05 billion](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework) of new bonds, a reduction of roughly 23% on those amounts. With Senegalese eurobonds trading around 50 cents since September, investors expect a larger effort than Ethiopia's.",
+        "Facing the official committee, a [group of at least eight fund managers](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html), advised by White & Case and then Alvarez & Marsal, reportedly holds about 42% of the outstanding eurobonds. The commercial banks, including Standard Chartered, Société Générale, Crédit Agricole CIB and MUFG, have formed their own committee. Private creditors were due to receive 62% of Senegal's external debt payments in 2026 in [projections by Debt Justice and FRAPP](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf), built on World Bank statistics, which explains why Beijing and Paris insist on their contribution. The holders have an argument that the earlier African cases did not give them: they bought on the basis of false figures, and part of the hidden debt was owed to bilateral creditors. They will contend that official lenders who accepted undeclared financing cannot ask them for a greater effort than their own."
+      ]
+    },
+    {
+      "heading": "Dakar's bottleneck: budgets without a majority",
+      "paragraphs": [
+        "In May 2026, President Faye [dismissed his prime minister, Ousmane Sonko](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/), and appointed Ahmadou Al Aminou Lo, a career central banker, in his place. Pastef, the party Sonko founded, holds 130 of the 165 seats in the National Assembly, which Sonko has chaired since then. The Assembly threw out the 2026 supplementary budget on 3 November through a procedural motion to reject, then the [first part of the 2027 budget](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html) on 18 November. The president brought the supplementary budget into force by [decree on 19 November](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/), with a deficit of 7.6% of GDP and CFAF 555 billion less investment, then the 2027 budget by [Decree No. 2026-2809 of 14 December](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html), invoking Article 68 of the Constitution, which allows this procedure when Parliament has not voted on the bill within sixty days.",
+        "The decree meets the IMF's formal condition without settling the question that will come back at every half-yearly review of a three-year programme. Deputies adopted a [resolution contesting the decree](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/) on the supplementary budget, and Ousmane Sonko [called the restructuring demanded by the IMF dishonourable](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout), arguing that it runs counter to the country's sovereignty. A fiscal adjustment enacted by decree binds the executive, not the nation's elected representatives. Creditors who accept a haircut in exchange for consolidation commitments know that a hostile parliamentary majority can reject tax laws, block the ratification of loan agreements and turn every spending cut into a conflict between the presidency and the Assembly. A censure motion against the Lo government, which Pastef has the votes to pass, would also interrupt the negotiation just when the official committee and the bondholders need a stable counterpart. This political risk, absent from sustainability analyses, will be built into the price they demand.",
+        "Between now and 13 March, Dakar faces a choice on two fronts. The first concerns the 2028 eurobond payment: making it preserves the reputation of a debtor that has never defaulted, but transfers about CFAF 240 billion to creditors from whom it will then seek a haircut, at a time when every franc of reserves counts. The second concerns transparency about the base. Publishing the terms of the TRS and the treatment planned for the regional institutions would deprive eurobond holders of their best argument for delay and allow the official committee to assess comparability on terms known to all. The Common Framework precedents suggest that delays have come less from procedure than from information asymmetries between creditors. The Senegalese government, whose crisis began with concealed information, has the means to remove those asymmetries faster than its predecessors did."
+      ]
+    },
+    {
+      "heading": "Scenarios",
+      "paragraphs": [],
+      "scenarios": [
+        {
+          "level": "most",
+          "title": "An approved programme, and private talks that run past the March deadline",
+          "text": "The IMF board approves the programme at the end of December or in January and a first disbursement follows. Senegal makes the 13 March 2027 payment using that disbursement and the regional market. The memorandum of understanding with the official committee, based on maturity extensions, is signed in the second half of 2027; the deal with eurobond holders follows several months later, after at least one unfavourable comparability assessment. CFA franc debt stays outside the treatment, at the cost of short-dated and expensive issuance on the WAMU market."
+        },
+        {
+          "level": "less",
+          "title": "A comprehensive offer that shortens the negotiation",
+          "text": "Dakar publishes the terms of the TRS and settles the status of the regional institutions before the spring, then presents an offer based on the IMF parameters to the official committee and the private creditors at the same time. The Chinese and French co-chairs quickly confirm the comparability of a eurobond exchange combining a moderate haircut with a maturity extension. The agreement in principle with the committee comes before the summer of 2027 and the eurobonds climb well above 50 cents."
+        },
+        {
+          "level": "least",
+          "title": "A payment suspension under pressure from the Assembly",
+          "text": "The conflict between the presidency and Pastef spreads to tax laws or to a censure motion against the Lo government. The first programme review is delayed, the expected disbursement does not arrive and Senegal suspends the March 2027 payment. The formal default deepens the haircut demanded by the markets, WAMU banks cut back their purchases of Senegalese securities and the BCEAO has to support their liquidity, which raises the question of treating CFA franc debt."
+        }
+      ]
+    },
+    {
+      "heading": "Sources",
+      "paragraphs": [
+        "[Ministry of Finance and Budget of Senegal (DGFD), Quarterly statistical bulletin of public debt, Q3 2026, 6 December 2026](https://www.vie-publique.sn/docs/901b8644-d07b-48f7-ae07-50ebc2485995/bulletin-statistique-trimestriel-dette-publique-t3-2026.pdf) | [Ministry of Finance and Budget of Senegal, launch of the Senegal Debt Treatment Plan (PTDS), 1 September 2026](https://finances.gouv.sn/en/actualites/le-senegal-engage-une-etape-decisive-de-sa-strategie-de-gestion-active-de-la-dette-avec-le-lancement-du-plan-de-traitement-de-la-dette-du-senegal-ptds) | [Ministry of Finance and Budget of Senegal, clarification on TRS-type operations, 24 March 2026](https://finances.gouv.sn/en/actualites/clarification-a-la-suite-de-la-publication-dun-article-dans-la-presse-internationale-sur-les-operations-de-type-trs) | [IMF, Press Release No. 26/282, staff-level agreement on an Extended Credit Facility with Senegal, 1 September 2026](https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement) | [IMF, Press Release No. 25/360, conclusion of the staff visit to Senegal, 6 November 2025](https://www.imf.org/en/news/articles/2025/11/06/pr-25360-senegal-imf-concludes-visit/index.md) | [CNBC Africa (Reuters), Senegal's bilateral lenders form official creditor committee, 3 December 2026](https://www.cnbcafrica.com/2026/senegals-bilateral-lenders-form-official-creditor-committee-sources-say) | [Le Soleil, President Diomaye Faye brings the 2027 finance law into force by decree, 14 December 2026](https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/) | [Dakaractu, 2027 initial finance law brought into force by decree, 15 December 2026](https://dakaractu.com/LFI-2027-mise-en-vigueur-par-decret-Ousmane-Sonko-et-les-deputes-de-Pastef-vont-ils-preparer-une-nouvelle-resolution_a279216.html) | [Dakaractu, IMF Executive Board expected to consider the programme on 22 December, 14 December 2026](https://www.dakaractu.com/Senegal-FMI-le-Conseil-d-administration-devrait-examiner-le-programme-de-22-milliards-de-dollars-le-22-decembre_a279194.html) | [ModernGhana (Reuters), IMF chalks out roadmap for approval of Senegal's programme, 11 December 2026](https://www.modernghana.com/news/1552486/imf-chalks-out-roadmap-for-approval-of-senegals.amp) | [Al Jazeera, Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout, 15 December 2026](https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout) | [Dakaractu, 2027 finance bill rejected by 126 votes to 18, 18 November 2026](https://www.dakaractu.com/Assemblee-nationale-Le-projet-de-loi-de-finances-2027-rejete-par-126-voix-contre-18_a278360.html) | [Benin Web TV, Diomaye Faye brings the 2026 supplementary budget into force by decree, 19 November 2026](https://beninwebtv.bj/senegal-diomaye-faye-decret-budget-rectificatif-2026/) | [Africanews, Faye replaces Sonko with economist PM, 26 May 2026](https://www.africanews.com/2026/05/26/senegals-power-rift-deepens-as-faye-replaces-sonko-with-economist-pm/) | [Le Journal de l'Économie sénégalaise via AllAfrica, Senegal's eurobond repayment schedule, 30 November 2026](https://fr.allafrica.com/stories/202612020349.html) | [Le Soleil, audit of public finances: the Court of Auditors' report, 13 February 2025](https://lesoleil.sn/actualites/economie/audit-des-finances-publiques-le-rapport-accablant-de-la-cour-des-comptes/) | [Financial Afrik, the Court of Auditors publishes figures on public debt, 12 February 2025](https://www.financialafrik.com/2025/02/12/senegal-la-cour-des-comptes-publie-des-chiffres-alarmants-sur-la-dette-publique) | [Financial Afrik, hidden debt, undeclared debt, odious debt, 19 June 2026](https://www.financialafrik.com/2026/06/19/senegal-dette-cachee-dette-non-declaree-dette-odieuse-que-faut-il-retenir/) | [FinDevLab, Senegal's undeclared external public debt, 8 December 2025](https://findevlab.org/?p=34541) | [IMF, general government gross debt of Senegal (% of GDP), via FRED](https://fred.stlouisfed.org/series/SENGGXWDGG01GDPPT) | [TimesLIVE (Reuters), Senegal aims for rapid debt fix under enhanced version of G20 mechanism, 13 October 2026](https://www.timeslive.co.za/news/africa/2026-10-13-analysis-senegal-aims-for-rapid-debt-fix-under-enhanced-version-of-g20-mechanism/) | [Polity (Reuters), Senegal's $44bn debt dilemma, 29 September 2026](https://polity.org.za/article/senegals-44bn-debt-dilemma-to-whom-does-it-owe-money-and-why-it-matters-2026-09-29) | [Dakaractu (Reuters), bondholders organise, 10 September 2026](https://www.dakaractu.com/Dette-du-Senegal-accord-avec-le-FMI-des-detenteurs-d-obligations-s-organisent-et-recrutent-White-Case-les-creanciers-du_a275860.html) | [Sika Finance, government securities held by WAMU banks in 2025 (BCEAO annual report)](https://www.sikafinance.com/premium/umoa-plus-de-23-600-milliards-fcfa-de-titres-publics-detenus-par-les-banques-en-2025_63537) | [EcoMatin, Fitch and West African banks exposed to Senegalese debt, 26 June 2026](https://ecomatin.net/dette-du-senegal-fitch-craint-un-choc-pour-les-banques-ouest-africaines) | [Le Journal de l'Économie sénégalaise via AllAfrica, BCEAO monetary policy committee, 10 September 2026](https://fr.allafrica.com/stories/202609110076.html) | [French Treasury (Direction générale du Trésor), reform of monetary cooperation between the WAEMU and France, 23 December 2019](https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france) | [Debt Justice and FRAPP, Senegal: private creditor profit, April 2026](https://debtjustice.org.uk/wp-content/uploads/2026/04/Senegal-private-creditor-profit_04.26.pdf) | [G20 and Paris Club, Common Framework for Debt Treatments beyond the DSSI, November 2020](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Images%20diverses/Common%20Framework/annexe_cadre_commun_pour_le_traitement_de_la_dette_0.pdf) | [Paris Club, the Common Framework and lessons learned](https://clubdeparis.org/sites/clubdeparis/accueil/dettes-traitements/traitements/reechelonnement-et-annulations/cadre-commun-et-lecons-tirees.html) | [Paris Club, Ghana country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/accords-signes-avec-le-club-de-p/recherche-accords-signes/fiches/ghana-11-juin-2024.html) | [Paris Club, Zambia country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/z/zambie-13-octobre-2023.html) | [Paris Club, Chad country page](https://clubdeparis.org/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/t/tchad-20-octobre-2022.html) | [Paris Club, Ethiopia country page](https://clubdeparis.org/en/sites/clubdeparis/accueil/pays-accords-signes/recherche-accords-signes/fiches/e/ethiopie-2-juillet-2025.html) | [IMF, Press Release No. 23/147 on Ghana's creditor committee, 12 May 2023](https://imf.org/en/News/Articles/2023/05/12/pr23147-ghana-managing-director-kristalina-georgieva-welcomes-statement-creditor-committee-ghana) | [IMF, Press Release No. 23/151, Ghana programme, 17 May 2023](https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana) | [IMF, Press Release No. 22/282 on Zambia's creditor committee, 30 July 2022](https://www.imf.org/en/News/Articles/2022/07/30/pr22282-Zambia-IMF-Managing-Director-Welcomes-Statement-Creditor-Committee-Zambia-Common-Framework) | [IMF, Press Release No. 22/297, Zambia programme, 31 August 2022](https://www.imf.org/en/News/Articles/2022/08/31/pr22297-imf-executive-board-approves-new-extended-credit-facility-arrangement-for-zambia) | [IMF, Press Release No. 21/375, Chad programme, 10 December 2021](https://www.imf.org/en/News/Articles/2021/12/10/pr21375-imf-executive-board-approves-new-extended-credit-facility-ecf-arrangement-for-chad) | [IMF, Press Release No. 24/291, Ethiopia programme, 29 July 2024](https://www.imf.org/en/News/Articles/2024/07/29/pr24291-ethiopia-imf-exec-board-approves-4yr-us3b-ecf-arr) | [Ghana Ministry of Finance, results of the domestic debt exchange, 14 February 2023](https://www.mofep.gov.gh/sites/default/files/news/MoF-Press-Release-DDE-RESULTS.pdf) | [Ghana Ministry of Finance, completion of the eurobond consent solicitations, 3 October 2024](https://www.mofep.gov.gh/sites/default/files/speeches/Press_Conference_-_Completion_of_Consent_Solicitations.pdf) | [CNBC Africa (Reuters), Zambia strikes preliminary deal on $3 bln international bond rework, 25 March 2024](https://cnbcafrica.com/2024/zambia-strikes-preliminary-deal-on-3-bln-international-bond-rework) | [Ethiopian Ministry of Finance, official committee's assessment of non-compliance, 29 January 2026](https://www.mofed.gov.et/blog/ethiopia-announces-assessment-of-official-creditor-committee-that-published-terms-of-eurobond-restructuring-are-noncompliant-with-the-comparability-of-treatment-principle/) | [Ethiopian Ministry of Finance, agreement in principle with bondholders, 29 June 2026](https://www.mofed.gov.et/blog/ethiopia-reaches-agreement-in-principle-with-ad-hoc-committee-of-bondholders-on-principal-financial-terms-of-restructuring-of-2024-notes/) | [Ethiopian Ministry of Finance, favourable comparability of treatment assessment, August 2026](https://www.mofed.gov.et/blog/ethiopia-announces-favourable-comparability-of-treatment-assessment-of-official-creditor-committee-regarding-agreed-terms-of-eurobond-restructuring/) | [Zawya (Reuters), China calls on Zambia's creditors to take fair burden in debt restructuring](https://zawya.com/en/world/africa/china-calls-on-zambias-creditors-to-take-fair-burden-in-debt-restructuring-t057mzmm)"
+      ]
+    }
+  ],
+  "notes": [
+    "Michael Tomz, professor of political science at Stanford University (William Bennett Munro Professor) and senior fellow at the Stanford Institute for Economic Policy Research. Reputation and International Cooperation: Sovereign Debt across Three Centuries, Princeton, Princeton University Press, 2007.",
+    "Patrick Bolton, French economist, professor at Columbia University and Imperial College Business School (London); Olivier Jeanne, French economist, professor at Johns Hopkins University and nonresident senior fellow at the Peterson Institute for International Economics. “Structuring and Restructuring Sovereign Debt: The Role of Seniority”, Review of Economic Studies, vol. 76, no. 3, 2009, pp. 879-902.",
+    "Nicola Gennaioli, professor of finance at Bocconi University (Milan); Alberto Martin, researcher at the Centre de Recerca en Economia Internacional (CREi) and professor at Pompeu Fabra University (Barcelona); Stefano Rossi, professor of finance at Bocconi University. “Sovereign Default, Domestic Banks, and Financial Institutions”, Journal of Finance, vol. 69, no. 2, 2014, pp. 819-866.",
+    "Anna Gelpern, professor of law and international finance at Georgetown University Law Center; Sebastian Horn, economist at the World Bank; Scott Morris, then senior fellow at the Center for Global Development; Brad Parks, executive director of AidData (College of William & Mary); Christoph Trebesch, professor at Kiel University and research director at the Kiel Institute for the World Economy. “How China Lends: A Rare Look into 100 Debt Contracts with Foreign Governments”, Economic Policy, vol. 38, no. 114, 2023, pp. 345-416.",
+    "Rohan Pitchford, professor at the Research School of Economics of the Australian National University; Mark L. J. Wright, then professor of economics at the University of California, Los Angeles, later an economist in the US Federal Reserve System. “Holdouts in Sovereign Debt Restructuring: A Theory of Negotiation in a Weak Contractual Environment”, Review of Economic Studies, vol. 79, no. 2, 2012, pp. 812-837."
+  ]
+},
 {
   "id": 12,
   "day": "19",
