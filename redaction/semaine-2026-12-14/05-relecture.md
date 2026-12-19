@@ -1,3 +1,5 @@
+ACCORD DE PUBLICATION : donné le 19 décembre 2026 à 13 h 24 (heure de Paris) pour le samedi 19 décembre 2026, mise en ligne immédiate (accord après 11 h le samedi de publication) ; branche veille-2026-12-17
+
 # Semaine du 14 décembre 2026 : relecture
 
 Relu le jeudi 17 décembre 2026 (heure de Paris) par l'agent relecteur. Branche `veille-2026-12-17`, analyse id 13, commit de relecture 485a8a8.
