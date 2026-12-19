@@ -49,3 +49,10 @@ Confirmés : comité formé fin novembre, coprésidence sino-française selon de
 ## Note de solidité : 8/10
 
 Raisonnement clair et propre (assiette étroite, report de l'effort sur les privés, comparabilité puis légitimité budgétaire), contre-argument ghanéen discuté loyalement, scénarios distincts. Les faits restants sont confirmés ; la principale fragilité est la coprésidence non officielle, présentée comme telle.
+
+## Contrôle complémentaire du samedi 19 décembre 2026 (13 h 30, heure de Paris)
+
+Relance manuelle de la tâche de relecture. La relecture complète du 17 décembre reste valable ; aucun commit nouveau sur `veille-2026-12-17` depuis 485a8a8, déploiement de prévisualisation Vercel READY.
+
+- Actualité vérifiée du 17 au 19 décembre : le conseil du FMI reste annoncé pour le 22 décembre par des sources de presse (allAfrica, Le Soleil, 16 décembre), toujours sans confirmation du FMI ; certaines reprises évoquent le 21 décembre. Aucune déclaration officielle du comité des créanciers ni du FMI sur des assurances de financement pour le Sénégal ; la coprésidence Chine-France reste non officielle. Le texte (conditionnel, « peut-être dès le 22 décembre », « date que le FMI n'avait pas confirmée le 17 décembre ») reste exact : aucune correction.
+- Aucun accord de publication reçu ; la mise en ligne de 11 h n'a donc pas eu lieu. Si Ismaël donne son accord aujourd'hui, publication immédiate (accord après 11 h le samedi de publication). Sans accord avant le 20 décembre, l'analyse tombe dans la pause des fêtes : la date affichée (19 DÉC 2026) et le passage sur le conseil du FMI devront être mis à jour avant toute mise en ligne en janvier.
